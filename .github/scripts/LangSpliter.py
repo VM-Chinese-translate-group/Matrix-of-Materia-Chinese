@@ -41,10 +41,8 @@ from ftb_snbt_lib.tag import Compound, List, String
 
 # --- 拆分逻辑配置 ---
 CATEGORIES_TO_FILES = {
-    "en_us_chapters.json": ["chapter_group.", "chapter."],
+    "en_us_chapters.json": ["chapter_group."],
     "en_us_reward_tables.json": ["reward_table."],
-    "en_us_quests.json": ["quest."],
-    "en_us_tasks.json": ["task.", "tasks."]
 }
 OTHER_ENTRIES_FILE = "en_us_other_entries.json"
 
