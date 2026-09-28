@@ -1,0 +1,22 @@
+{
+  "colors": {
+    "accent": "#AA00FF",
+    "base": "#444444"
+  },
+  "display": {
+    "offset": [0, 2, 0],
+    "scale": 1
+  },
+  "item": {
+    "id": "kubejs:purple_materia",
+    "count": 1
+  },
+  "animation": {
+      "type": "spinning",
+      "speed": 0.20
+    },
+  "name": {
+    "color": "#AA55FF",
+    "translate": "Chapter 4: Equivilant Exchange"
+  }
+}

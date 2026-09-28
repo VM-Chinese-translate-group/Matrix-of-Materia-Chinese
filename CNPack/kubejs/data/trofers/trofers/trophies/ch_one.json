@@ -1,0 +1,22 @@
+{
+  "colors": {
+    "accent": "#FFFFFF",
+    "base": "#444444"
+  },
+  "display": {
+    "offset": [0, 2, 0],
+    "scale": 1
+  },
+  "item": {
+    "id": "kubejs:white_materia",
+    "count": 1
+  },
+  "animation": {
+      "type": "spinning",
+      "speed": 0.20
+    },
+  "name": {
+    "color": "#FFFFFF",
+    "translate": "Chapter 1: The Basics"
+  }
+}

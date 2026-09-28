@@ -1,0 +1,22 @@
+{
+  "colors": {
+    "accent": "#000055",
+    "base": "#444444"
+  },
+  "display": {
+    "offset": [0, 2, 0],
+    "scale": 1
+  },
+  "item": {
+    "id": "kubejs:black_materia",
+    "count": 1
+  },
+  "animation": {
+      "type": "spinning",
+      "speed": 0.20
+    },
+  "name": {
+    "color": "#888888",
+    "translate": "Chapter 3: Totally Not Oil"
+  }
+}

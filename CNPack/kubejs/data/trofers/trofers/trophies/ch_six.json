@@ -1,0 +1,22 @@
+{
+  "colors": {
+    "accent": "#ff5496",
+    "base": "#444444"
+  },
+  "display": {
+    "offset": [0, 2, 0],
+    "scale": 1
+  },
+  "item": {
+    "id": "kubejs:rainbow_materia",
+    "count": 1
+  },
+  "animation": {
+      "type": "spinning",
+      "speed": 0.20
+    },
+  "name": {
+    "color": "#ff5496",
+    "translate": "Chapter 6: Magnum Opus"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "colors": {
+    "accent": "#4555FF",
+    "base": "#444444"
+  },
+  "display": {
+    "offset": [0, 2, 0],
+    "scale": 1
+  },
+  "item": {
+    "id": "kubejs:blue_materia",
+    "count": 1
+  },
+  "animation": {
+      "type": "spinning",
+      "speed": 0.20
+    },
+  "name": {
+    "color": "#BCCCFF",
+    "translate": "Chapter 2: Fluid Dynamics"
+  }
+}

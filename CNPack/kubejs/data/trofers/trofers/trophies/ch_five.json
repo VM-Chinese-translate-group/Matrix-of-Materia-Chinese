@@ -1,0 +1,22 @@
+{
+  "colors": {
+    "accent": "#00FF00",
+    "base": "#444444"
+  },
+  "display": {
+    "offset": [0, 2, 0],
+    "scale": 1
+  },
+  "item": {
+    "id": "kubejs:green_materia",
+    "count": 1
+  },
+  "animation": {
+      "type": "spinning",
+      "speed": 0.20
+    },
+  "name": {
+    "color": "#00FF00",
+    "translate": "Chapter 5: Staggering Reactors"
+  }
+}
