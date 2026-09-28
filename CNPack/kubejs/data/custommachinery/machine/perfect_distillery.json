@@ -1,7 +1,7 @@
 {
   "name": {
     "text": {
-      "translate": "Perfect Distillery"
+      "translate": "block.custommachinery.perfect_distillery"
     }
   },
   "appearance": {
@@ -27,7 +27,7 @@
   },
   "tooltips": {
     "text": {
-      "translate": "Requires a number of Chemically Inert Casings on top equal to or greater than the number of outputs in the recipe it is performing."
+      "translate": "item.custommachinery.perfect_distillery.tooltips"
     }
   }
 }

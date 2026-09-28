@@ -1,7 +1,7 @@
 {
   "name": {
     "text": {
-      "translate": "Perfect Chemical Reactor"
+      "translate": "block.custommachinery.perfect_chemical_reactor"
     }
   },
   "appearance": {
@@ -27,7 +27,7 @@
   },
   "tooltips": {
     "text": {
-      "translate": "Requires two Chemically Inert Casings, one directly above it and one directly below it."
+      "translate": "item.custommachinery.perfect_chemical_reactor.tooltips"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": {
     "text": {
-      "translate": "Greenhouse"
+      "translate": "block.custommachinery.greenhouse"
     }
   },
   "appearance": {
@@ -133,7 +133,7 @@
   },
   "tooltips": {
     "text": {
-      "translate": "Must be placed directly below the Barriers on the roof."
+      "translate": "item.custommachinery.greenhouse.tooltips"
     }
   }
 }

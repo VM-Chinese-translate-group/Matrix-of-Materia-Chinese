@@ -1,7 +1,7 @@
 {
   "name": {
     "text": {
-      "translate": "Fission Reactor"
+      "translate": "block.custommachinery.fission_reactor"
     }
   },
   "appearance": {
@@ -221,7 +221,7 @@
   ],
   "tooltips": {
     "text": {
-      "translate": "Requires 20 Radiation Proof Casings in the 3x3x3 area around it."
+      "translate": "item.custommachinery.fission_reactor.tooltips"
     }
   }
 }

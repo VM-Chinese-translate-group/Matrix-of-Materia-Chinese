@@ -1,7 +1,7 @@
 {
   "name": {
     "text": {
-      "translate": "Manufactory"
+      "translate": "block.custommachinery.manufactory"
     }
   },
   "appearance": {
@@ -130,7 +130,7 @@
       "y": 10,
       "text": {
         "text": {
-          "translate": "Manufactory"
+          "translate": "gui.custommachinery.manufactory"
         },
         "color": "dark_gray"
       }

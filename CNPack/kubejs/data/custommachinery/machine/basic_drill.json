@@ -1,7 +1,7 @@
 {
   "name": {
     "text": {
-      "translate": "Basic Materia Driller"
+      "translate": "block.custommachinery.basic_drill"
     }
   },
   "appearance": {
@@ -107,7 +107,7 @@
   },
   "tooltips": {
     "text": {
-      "translate": "Must be placed on a Materia Deposit."
+      "translate": "item.custommachinery.basic_drill.tooltips"
     }
   }
 }

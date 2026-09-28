@@ -1,7 +1,7 @@
 {
   "name": {
     "text": {
-      "translate": "Liquid-State Materia Driller"
+      "translate": "block.custommachinery.liquid_drill"
     }
   },
   "appearance": {
@@ -89,7 +89,7 @@
   ],
   "tooltips": {
     "text": {
-      "translate": "Must be placed on a Materia Deposit."
+      "translate": "item.custommachinery.liquid_drill.tooltips"
     }
   }
 }

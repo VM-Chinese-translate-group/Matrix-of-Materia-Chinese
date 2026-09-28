@@ -1,7 +1,7 @@
 {
   "name": {
     "text": {
-      "translate": "Precision Manufactory"
+      "translate": "block.custommachinery.precision_manufactory"
     }
   },
   "appearance": {
@@ -190,7 +190,7 @@
       "y": 10,
       "text": {
         "text": {
-          "translate": "Precision Manufactory"
+          "translate": "gui.custommachinery.percision_manufactory"
         },
         "color": "dark_gray"
       }
