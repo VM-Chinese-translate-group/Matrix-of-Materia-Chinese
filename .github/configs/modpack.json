@@ -1,11 +1,11 @@
 {
-  "configured": false,
+  "configured": true,
   "packId": 1536908,
   "packName": "Matrix of Materia",
   "versionPattern": "matrix_of_materia-{version} 1.21.1",
   "mcVersion": "1.21.1", 
   "loader": "neoforge",
-  "updateMethod": "cursethebeast",
+  "updateMethod": "api",
   "infoFilePath": "CNPack/modpackinfo.json",
   "sourceDir": "Source",
   "paratranz": {
