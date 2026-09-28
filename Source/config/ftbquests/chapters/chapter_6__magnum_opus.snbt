@@ -1,0 +1,544 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_6__magnum_opus"
+	group: "18F50C423931A3D8"
+	icon: {
+		id: "kubejs:rainbow_materia"
+	}
+	id: "04811F658EDCCC12"
+	images: [
+		{
+			height: 3.0d
+			image: "kubejs:textures/quest_book/chapter_six.png"
+			rotation: 0.0d
+			width: 10.6d
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			height: 2.0d
+			image: "kubejs:item/rainbow_materia"
+			rotation: -20.0d
+			width: 2.0d
+			x: -5.5d
+			y: 0.0d
+		}
+		{
+			height: 1.3d
+			image: "kubejs:item/rainbow_materia"
+			rotation: 15.0d
+			width: 1.3d
+			x: -5.0d
+			y: -1.5d
+		}
+		{
+			height: 1.8d
+			image: "kubejs:item/rainbow_materia"
+			rotation: -5.0d
+			width: 1.8d
+			x: 5.1785714285714235d
+			y: -0.34642857142857153d
+		}
+	]
+	order_index: 5
+	quest_links: [{
+		id: "71A6C27C923903E2"
+		linked_quest: "7FD1E26751147B23"
+		shape: "hexagon"
+		x: -1.0d
+		y: 3.0d
+	}]
+	quests: [
+		{
+			dependencies: [
+				"74EB7A3313EB1606"
+				"1EB7939C31D9D61F"
+				"65CEA274944E314A"
+				"2B0C83C83D4F2ACB"
+			]
+			icon: {
+				id: "kubejs:rainbow_materia"
+			}
+			id: "3E391D09CF7BA860"
+			rewards: [{
+				id: "32B15E1DF07E0741"
+				item: {
+					components: {
+						"trofers:trophy": "trofers:ch_six"
+					}
+					count: 1
+					id: "trofers:large_pillar"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				consume_items: true
+				count: 64L
+				id: "2BF2E173E56AF233"
+				item: { count: 1, id: "kubejs:rainbow_materia" }
+				type: "item"
+			}]
+			x: 0.25d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"66CC9C8237A82FC0"
+				"758DF9ED26770083"
+			]
+			icon: {
+				components: {
+					"custommachinery:machine": "custommachinery:perfect_drill"
+				}
+				id: "custommachinery:custom_machine_item"
+			}
+			id: "407836134DAFB281"
+			tasks: [{
+				id: "0DF42DBC052C85EC"
+				item: { components: { "custommachinery:machine": "custommachinery:perfect_drill" }, count: 1, id: "custommachinery:custom_machine_item" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"66CC9C8237A82FC0"
+				"758DF9ED26770083"
+			]
+			id: "1DAB71F17AE7F056"
+			tasks: [{
+				id: "21C48BBD234FBDEC"
+				item: { components: { "custommachinery:machine": "custommachinery:perfect_greenhouse" }, count: 1, id: "custommachinery:custom_machine_item" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"62CC08DC76B16AD5"
+				"3293015EC935D39D"
+				"66CC9C8237A82FC0"
+				"758DF9ED26770083"
+			]
+			icon: {
+				components: {
+					"custommachinery:machine": "custommachinery:perfect_reformer"
+				}
+				id: "custommachinery:custom_machine_item"
+			}
+			id: "47B405EAA62A400A"
+			tasks: [
+				{
+					id: "27BBF7601486EC79"
+					item: { components: { "custommachinery:machine": "custommachinery:perfect_melter" }, count: 1, id: "custommachinery:custom_machine_item" }
+					match_components: "strict"
+					type: "item"
+				}
+				{
+					id: "1B5D94EC93AA3699"
+					item: { components: { "custommachinery:machine": "custommachinery:perfect_reformer" }, count: 1, id: "custommachinery:custom_machine_item" }
+					match_components: "strict"
+					type: "item"
+				}
+			]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"66CC9C8237A82FC0"
+				"758DF9ED26770083"
+			]
+			icon: {
+				components: {
+					"custommachinery:machine": "custommachinery:perfect_mixer"
+				}
+				id: "custommachinery:custom_machine_item"
+			}
+			id: "1CF37EFF2BCF0CAB"
+			tasks: [
+				{
+					id: "662EDFE2BCC0354F"
+					item: { components: { "custommachinery:machine": "custommachinery:perfect_centrifuge" }, count: 1, id: "custommachinery:custom_machine_item" }
+					match_components: "strict"
+					type: "item"
+				}
+				{
+					id: "4C430818D0E06541"
+					item: { components: { "custommachinery:machine": "custommachinery:perfect_mixer" }, count: 1, id: "custommachinery:custom_machine_item" }
+					match_components: "strict"
+					type: "item"
+				}
+			]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"66CC9C8237A82FC0"
+				"7FD1E26751147B23"
+				"758DF9ED26770083"
+			]
+			icon: {
+				components: {
+					"custommachinery:machine": "custommachinery:perfect_distillery"
+				}
+				id: "custommachinery:custom_machine_item"
+			}
+			id: "79CEAD9651434570"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "67819FFA16378B7E"
+					item: { components: { "custommachinery:machine": "custommachinery:perfect_chemical_reactor" }, count: 1, id: "custommachinery:custom_machine_item" }
+					match_components: "strict"
+					type: "item"
+				}
+				{
+					id: "17D5E490706F7614"
+					item: { components: { "custommachinery:machine": "custommachinery:perfect_distillery" }, count: 1, id: "custommachinery:custom_machine_item" }
+					match_components: "strict"
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"62CC08DC76B16AD5"
+				"3293015EC935D39D"
+				"66CC9C8237A82FC0"
+				"758DF9ED26770083"
+			]
+			id: "48AC42FA7F653192"
+			tasks: [{
+				id: "0F31F6462A1D4DF3"
+				item: { components: { "custommachinery:machine": "custommachinery:perfect_manufactory" }, count: 1, id: "custommachinery:custom_machine_item" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"66CC9C8237A82FC0"
+				"7FD1E26751147B23"
+				"758DF9ED26770083"
+			]
+			id: "65CEA274944E314A"
+			shape: "hexagon"
+			tasks: [{
+				id: "2F241EB1DE6D191C"
+				item: { components: { "custommachinery:machine": "custommachinery:fusion_reactor" }, count: 1, id: "custommachinery:custom_machine_item" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["758DF9ED26770083"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				id: "kubejs:white_materia"
+			}
+			id: "1BBA8687A01F5B26"
+			shape: "circle"
+			tasks: [{
+				id: "289D453304D0A033"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["758DF9ED26770083"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				id: "kubejs:blue_materia"
+			}
+			id: "405A4BAE47226EA8"
+			tasks: [{
+				id: "5BFB63CA55109B95"
+				type: "checkmark"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["758DF9ED26770083"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				id: "kubejs:black_materia"
+			}
+			id: "705FDEEEFF15D4EF"
+			tasks: [{
+				id: "43658D8484905160"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["758DF9ED26770083"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				id: "kubejs:purple_materia"
+			}
+			id: "2C2C2555EB5DCDA6"
+			tasks: [{
+				id: "200821D41F050B1E"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["758DF9ED26770083"]
+			hide_dependency_lines: true
+			hide_dependent_lines: true
+			icon: {
+				id: "kubejs:green_materia"
+			}
+			id: "43C29937A40AD71A"
+			tasks: [{
+				id: "629B6BED8240B22B"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["758DF9ED26770083"]
+			hide_dependency_lines: true
+			icon: {
+				id: "kubejs:room_key"
+			}
+			id: "6E34D1424AB37475"
+			shape: "hexagon"
+			tasks: [{
+				id: "529FD71562CFDAE1"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6E34D1424AB37475"]
+			icon: {
+				id: "kubejs:lime_materia"
+			}
+			id: "5B5D3A140BC15C0C"
+			rewards: [{
+				id: "54E1F0644E74993C"
+				item: {
+					count: 1
+					id: "kubejs:room_key"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 512L
+					id: "7D189F568F438ABA"
+					item: { count: 1, id: "kubejs:green_materia" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 512L
+					id: "7E929CB61C4DED2D"
+					item: { count: 1, id: "kubejs:lime_materia" }
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["6E34D1424AB37475"]
+			icon: {
+				id: "kubejs:magenta_materia"
+			}
+			id: "05E1D8327A656ED2"
+			rewards: [{
+				id: "01C33519261FD62E"
+				item: {
+					count: 1
+					id: "kubejs:room_key"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 512L
+					id: "594DD42CC370DFFC"
+					item: { count: 1, id: "kubejs:magenta_materia" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 512L
+					id: "0B3E027B3AD4B200"
+					item: { count: 1, id: "kubejs:pink_materia" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6E34D1424AB37475"]
+			icon: {
+				id: "kubejs:light_gray_materia"
+			}
+			id: "4AC7452BE64C462F"
+			rewards: [{
+				id: "7A60D4EB73F5A853"
+				item: {
+					count: 1
+					id: "kubejs:room_key"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 512L
+					id: "773EB0B663A9389C"
+					item: { count: 1, id: "kubejs:light_gray_materia" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 512L
+					id: "0E6D0E672AB0A933"
+					item: { count: 1, id: "kubejs:light_blue_materia" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 512L
+					id: "486EAAF70C13326B"
+					item: { count: 1, id: "kubejs:yellow_materia" }
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6E34D1424AB37475"]
+			icon: {
+				id: "kubejs:brown_materia"
+			}
+			id: "2BFAF8A0EC1DE905"
+			rewards: [{
+				id: "2F221AECD0CE7D80"
+				item: {
+					count: 1
+					id: "kubejs:room_key"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 512L
+					id: "765A3B38310C9D20"
+					item: { count: 1, id: "kubejs:brown_materia" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 512L
+					id: "77F6840EE07A6070"
+					item: { count: 1, id: "kubejs:blue_materia" }
+					type: "item"
+				}
+			]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6E34D1424AB37475"]
+			icon: {
+				id: "kubejs:red_materia"
+			}
+			id: "316DCF2B1617ECE7"
+			rewards: [{
+				id: "2A2CA3EBD1DFF188"
+				item: {
+					count: 1
+					id: "kubejs:room_key"
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					consume_items: true
+					count: 512L
+					id: "721585DB26EBE65C"
+					item: { count: 1, id: "kubejs:red_materia" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 512L
+					id: "364FFD8ADD93C4D4"
+					item: { count: 1, id: "kubejs:gray_materia" }
+					type: "item"
+				}
+			]
+			x: 1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["66CC9C8237A82FC0"]
+			icon: {
+				id: "kubejs:perfect_casing"
+			}
+			id: "758DF9ED26770083"
+			shape: "hexagon"
+			tasks: [{
+				id: "616814CE63DA2D5C"
+				type: "checkmark"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"67819FFA16378B7E"
+				"79CEAD9651434570"
+			]
+			dependency_requirement: "one_completed"
+			icon: {
+				id: "kubejs:antimateria_bucket"
+			}
+			id: "2B0C83C83D4F2ACB"
+			shape: "hexagon"
+			tasks: [{
+				id: "56CA372BEC8A6F43"
+				type: "checkmark"
+			}]
+			x: -0.5d
+			y: 4.0d
+		}
+	]
+}

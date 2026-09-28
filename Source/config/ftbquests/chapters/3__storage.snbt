@@ -1,0 +1,128 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "3__storage"
+	group: "6E3049D11D7C176F"
+	icon: {
+		id: "refinedstorage:red_creative_controller"
+	}
+	id: "2964DD4BA53E4F30"
+	images: [{
+		height: 2.0d
+		image: "kubejs:textures/quest_book/utility.png"
+		rotation: 0.0d
+		width: 10.4d
+		x: 0.0d
+		y: 0.5d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "refinedstorage:creative_wireless_grid"
+			}
+			id: "15089635D0B62312"
+			tasks: [
+				{
+					id: "10717D5AD75D51DE"
+					item: { count: 1, id: "refinedstorage:creative_wireless_grid" }
+					type: "item"
+				}
+				{
+					id: "4B7F7D547C238F84"
+					item: { components: { "ftbfiltersystem:filter": "item_tag(refinedstorage:wireless_transmitters)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+					type: "item"
+				}
+			]
+			x: -1.5d
+			y: 2.0d
+		}
+		{
+			id: "7134EEEAF49E77C0"
+			tasks: [{
+				id: "5A2B8F5CA793A500"
+				item: { count: 1, id: "refinedstorage:creative_storage_block" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			id: "1F33CFED0E805FD3"
+			tasks: [{
+				id: "1EEBADFC4E6D412A"
+				item: { count: 1, id: "actuallyadditions:travelers_sack" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			id: "7935B49EB7E1E9C1"
+			tasks: [{
+				id: "22F0EB6F7C897671"
+				item: { count: 1, id: "actuallyadditions:void_sack" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			id: "7E40D346CF8BE8A3"
+			tasks: [{
+				id: "2E0C6F9D887C3B28"
+				item: { count: 1, id: "actuallyadditions:crafter_on_a_stick" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			id: "6CF2997B7262FFDB"
+			tasks: [{
+				id: "3C33AE71664B142E"
+				item: { count: 1, id: "flightblocks:flight_block" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 2.0d
+		}
+		{
+			id: "6348D10DEDA008C9"
+			tasks: [{
+				id: "466E29149474627F"
+				item: { count: 1, id: "custommachinery:configuration_card" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "refinedstorage:red_creative_controller"
+			}
+			id: "18A0679FB9AA1915"
+			tasks: [{
+				id: "1281E70E90579E0C"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(refinedstorage:creative_controllers)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "refinedstorage:red_crafting_grid"
+			}
+			id: "104ABEDEF8D44350"
+			tasks: [{
+				id: "757AF7E08DA8F774"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(refinedstorage:crafting_grids)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 2.0d
+		}
+	]
+}

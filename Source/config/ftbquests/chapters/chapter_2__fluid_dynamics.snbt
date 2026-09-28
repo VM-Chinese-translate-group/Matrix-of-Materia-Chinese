@@ -1,0 +1,272 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_2__fluid_dynamics"
+	group: "18F50C423931A3D8"
+	icon: {
+		id: "kubejs:blue_materia"
+	}
+	id: "783928804E40322A"
+	images: [
+		{
+			height: 3.0d
+			image: "kubejs:textures/quest_book/chapter_two.png"
+			rotation: 0.0d
+			width: 11.4d
+			x: 2.5d
+			y: -1.0d
+		}
+		{
+			height: 2.0d
+			image: "kubejs:item/orange_materia"
+			rotation: -30.0d
+			width: 2.0d
+			x: -3.0d
+			y: 0.5d
+		}
+		{
+			height: 2.3d
+			image: "kubejs:item/blue_materia"
+			rotation: 20.0d
+			width: 2.3d
+			x: 8.0d
+			y: 0.5d
+		}
+		{
+			height: 1.9d
+			image: "kubejs:item/brown_materia"
+			rotation: -10.0d
+			width: 1.9d
+			x: 8.0d
+			y: -1.0d
+		}
+	]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["10D5A5C0BCB86502"]
+			id: "28EFB4FA1B7D13C6"
+			shape: "hexagon"
+			tasks: [{
+				id: "081C9D001B555E6A"
+				item: { components: { "custommachinery:machine": "custommachinery:greenhouse" }, count: 1, id: "custommachinery:custom_machine_item" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: -1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["018B5C01A9EF402F"]
+			id: "0DC921DEFD3F2137"
+			shape: "octagon"
+			tasks: [{
+				id: "521621DA8EB78764"
+				item: { count: 1, id: "kubejs:orange_materia" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["28EFB4FA1B7D13C6"]
+			icon: {
+				id: "actuallyadditions:canola"
+			}
+			id: "4B972891759DD16A"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "603B0DCCEC002FD7"
+					item: { count: 1, id: "actuallyadditions:canola" }
+					type: "item"
+				}
+				{
+					id: "6850392C2CBFFFD2"
+					item: { count: 1, id: "actuallyadditions:canola_press" }
+					type: "item"
+				}
+				{
+					id: "357A6A8416AFEE09"
+					item: { count: 1, id: "actuallyadditions:fermenting_barrel" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"4B972891759DD16A"
+				"7B08FD94B73358C4"
+			]
+			icon: {
+				id: "actuallyadditions:crystallized_oil_bucket"
+			}
+			id: "018B5C01A9EF402F"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "7F668903460AEA25"
+					item: { count: 1, id: "actuallyadditions:crystallized_canola_seed" }
+					type: "item"
+				}
+				{
+					id: "5CF215440BE2BA40"
+					item: { count: 1, id: "actuallyadditions:crystallized_oil_bucket" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["10D5A5C0BCB86502"]
+			id: "7B08FD94B73358C4"
+			shape: "hexagon"
+			tasks: [{
+				id: "62722FD76FB9643E"
+				item: { count: 1, id: "actuallyadditions:atomic_reconstructor" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: [
+				"74EB7A3313EB1606"
+				"1EB7939C31D9D61F"
+				"62E1F2BA89E07546"
+			]
+			icon: {
+				id: "kubejs:blue_materia"
+			}
+			id: "2D06FC7782CF333F"
+			rewards: [
+				{
+					id: "4D298DAA0B673484"
+					item: {
+						count: 1
+						id: "kubejs:room_key"
+					}
+					type: "item"
+				}
+				{
+					id: "0A24EC803230C5DC"
+					item: {
+						components: {
+							"trofers:trophy": "trofers:ch_two"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "0366E54725F5E919"
+					item: { count: 1, id: "kubejs:blue_materia" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "0C1DD253134F9A9D"
+					item: { count: 1, id: "kubejs:brown_materia" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["0DC921DEFD3F2137"]
+			icon: {
+				components: {
+					"custommachinery:machine": "custommachinery:melter"
+				}
+				id: "custommachinery:custom_machine_item"
+			}
+			id: "658947C9DFEC0ADA"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "609C7EA8AC583EF2"
+					item: { components: { "custommachinery:machine": "custommachinery:melter" }, count: 1, id: "custommachinery:custom_machine_item" }
+					match_components: "strict"
+					type: "item"
+				}
+				{
+					id: "77E94FE9005EA881"
+					item: { components: { "custommachinery:machine": "custommachinery:reformer" }, count: 1, id: "custommachinery:custom_machine_item" }
+					match_components: "strict"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0DC921DEFD3F2137"]
+			icon: {
+				components: {
+					"custommachinery:machine": "custommachinery:mixer"
+				}
+				id: "custommachinery:custom_machine_item"
+			}
+			id: "68A6D46D941C98D9"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "0E4479F67857B643"
+					item: { components: { "custommachinery:machine": "custommachinery:mixer" }, count: 1, id: "custommachinery:custom_machine_item" }
+					match_components: "strict"
+					type: "item"
+				}
+				{
+					id: "16F001CDDB8E21B3"
+					item: { components: { "custommachinery:machine": "custommachinery:centrifuge" }, count: 1, id: "custommachinery:custom_machine_item" }
+					match_components: "strict"
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"658947C9DFEC0ADA"
+				"68A6D46D941C98D9"
+			]
+			icon: {
+				id: "kubejs:blue_materic_sludge_bucket"
+			}
+			id: "62E1F2BA89E07546"
+			shape: "hexagon"
+			tasks: [{
+				id: "2A4A1A8645FE8582"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2D06FC7782CF333F"]
+			id: "217A4A4C7F23E64C"
+			shape: "rsquare"
+			tasks: [{
+				id: "1940494CE2C0B6F0"
+				item: { count: 1, id: "kubejs:chemically_inert_plate" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+	]
+}

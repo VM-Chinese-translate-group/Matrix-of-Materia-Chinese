@@ -1,0 +1,308 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_1__the_basics"
+	group: "18F50C423931A3D8"
+	icon: {
+		id: "kubejs:white_materia"
+	}
+	id: "70093605703D6CCD"
+	images: [
+		{
+			height: 3.0d
+			image: "kubejs:textures/quest_book/chapter_one.png"
+			rotation: 0.0d
+			width: 10.5d
+			x: 2.5d
+			y: -3.5d
+		}
+		{
+			height: 2.0d
+			image: "kubejs:item/white_materia"
+			rotation: 15.0d
+			width: 2.0d
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			height: 1.5d
+			image: "kubejs:item/red_materia"
+			rotation: 25.0d
+			width: 1.5d
+			x: 6.0d
+			y: -2.0d
+		}
+		{
+			height: 1.8d
+			image: "kubejs:item/gray_materia"
+			rotation: -20.0d
+			width: 1.8d
+			x: 7.0d
+			y: -2.5d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "kubejs:white_materia"
+			}
+			id: "1B6DD54613D1C579"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "2A0671957EE86AA9"
+					item: { count: 1, id: "kubejs:white_materia" }
+					type: "item"
+				}
+				{
+					id: "2136EE8970BC40A6"
+					item: { count: 1, id: "kubejs:white_materia_planks" }
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1B6DD54613D1C579"]
+			icon: {
+				id: "kubejs:cubic_materia"
+			}
+			id: "01EEA8827D1501B6"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "69B71353E6DB077E"
+					item: { count: 1, id: "kubejs:cubic_materia" }
+					type: "item"
+				}
+				{
+					id: "32BE641DAD4EF4A3"
+					item: { count: 1, id: "kubejs:red_materia" }
+					type: "item"
+				}
+				{
+					id: "58536C9EFE42A76F"
+					item: { count: 1, id: "kubejs:gray_materia" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01EEA8827D1501B6"]
+			id: "1EB7939C31D9D61F"
+			shape: "hexagon"
+			tasks: [{
+				id: "7CAAE72067C1B118"
+				item: { components: { "custommachinery:machine": "custommachinery:materia_burner" }, count: 1, id: "custommachinery:custom_machine_item" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["01EEA8827D1501B6"]
+			id: "74EB7A3313EB1606"
+			shape: "hexagon"
+			tasks: [{
+				id: "7EDFB9647EE8C35E"
+				item: { components: { "custommachinery:machine": "custommachinery:basic_drill" }, count: 1, id: "custommachinery:custom_machine_item" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"74EB7A3313EB1606"
+				"1EB7939C31D9D61F"
+			]
+			icon: {
+				id: "kubejs:red_materia"
+			}
+			id: "10D5A5C0BCB86502"
+			rewards: [{
+				id: "79CFA94BFBCE1160"
+				item: {
+					components: {
+						"trofers:trophy": "trofers:ch_one"
+					}
+					count: 1
+					id: "trofers:large_pillar"
+				}
+				type: "item"
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "0A9B7A4039F305A7"
+					item: { count: 1, id: "kubejs:gray_materia" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "6710D948E81436E0"
+					item: { count: 1, id: "kubejs:red_materia" }
+					type: "item"
+				}
+			]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["01EEA8827D1501B6"]
+			hide_dependency_lines: true
+			id: "30F60E640CD9DDFB"
+			shape: "hexagon"
+			tasks: [{
+				id: "71CFBB27F578947F"
+				item: { components: { "custommachinery:machine": "custommachinery:manufactory" }, count: 1, id: "custommachinery:custom_machine_item" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 6.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"30F60E640CD9DDFB"
+				"10D5A5C0BCB86502"
+			]
+			id: "0864D4909E4FF02B"
+			shape: "rsquare"
+			tasks: [{
+				id: "12FBB975E8C43285"
+				item: { count: 1, id: "kubejs:plate" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"30F60E640CD9DDFB"
+				"10D5A5C0BCB86502"
+			]
+			id: "302AB9D81CC5EF4B"
+			shape: "rsquare"
+			tasks: [{
+				id: "63877E9EDD7E5712"
+				item: { count: 1, id: "kubejs:wire" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"0864D4909E4FF02B"
+				"302AB9D81CC5EF4B"
+			]
+			id: "5D79FA1B17BD4865"
+			shape: "hexagon"
+			tasks: [{
+				id: "0000F516659ECA41"
+				item: { count: 1, id: "kubejs:circuit" }
+				type: "item"
+			}]
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10D5A5C0BCB86502"]
+			icon: {
+				id: "kubejs:room_key"
+			}
+			id: "54CDB687909E9D67"
+			rewards: [{
+				id: "5A0AF6EBA853DF6A"
+				item: {
+					count: 1
+					id: "kubejs:room_key"
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			tasks: [{
+				id: "5D21BCA2DD372750"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["01EEA8827D1501B6"]
+			id: "03F23C3D5790E3A8"
+			tasks: [{
+				id: "42EC792025E0E9FD"
+				item: { count: 1, id: "minecraft:redstone" }
+				type: "item"
+			}]
+			x: -0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["01EEA8827D1501B6"]
+			icon: {
+				id: "moderndynamics:item_pipe"
+			}
+			id: "10CB85B48E507C0D"
+			tasks: [
+				{
+					id: "3269B171F478F246"
+					item: { count: 1, id: "moderndynamics:item_pipe" }
+					type: "item"
+				}
+				{
+					id: "6A89DCD5E260F14E"
+					item: { count: 1, id: "pipez:energy_pipe" }
+					type: "item"
+				}
+			]
+			x: 0.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["01EEA8827D1501B6"]
+			id: "7C245A55E69FE2EC"
+			tasks: [{
+				id: "703EDF45BB8F4191"
+				item: { components: { "ftbfiltersystem:filter": "or(item(actuallyadditions:placer)item(actuallyadditions:breaker)item(actuallyadditions:dropper)item(actuallyadditions:ranged_collector))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1B6DD54613D1C579"]
+			icon: {
+				id: "kubejs:paxel"
+			}
+			id: "4F1B44ECE26FADCE"
+			tasks: [
+				{
+					id: "0CC3645BD882BFDC"
+					item: { count: 1, id: "kubejs:paxel" }
+					type: "item"
+				}
+				{
+					id: "7D15B6F524EB0939"
+					item: { count: 1, id: "moderndynamics:wrench" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: -1.0d
+		}
+	]
+}

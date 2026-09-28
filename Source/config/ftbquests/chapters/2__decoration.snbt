@@ -1,0 +1,213 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "2__decoration"
+	group: "6E3049D11D7C176F"
+	icon: {
+		id: "framedblocks:framed_cube"
+	}
+	id: "3859FF557BD10E88"
+	images: [{
+		height: 2.0d
+		image: "kubejs:textures/quest_book/decoration.png"
+		rotation: 0.0d
+		width: 15.6d
+		x: -0.5d
+		y: 0.0d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			id: "6761BCF581FEE8BB"
+			tasks: [{
+				id: "63BE4FA0095388F6"
+				item: { count: 1, id: "framedblocks:framed_cube" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 1.5d
+		}
+		{
+			id: "273766156C76DBE0"
+			tasks: [{
+				id: "0DF2F7FDDE4D5879"
+				item: { count: 1, id: "minecraft:item_frame" }
+				type: "item"
+			}]
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "kubejs:white_materia_planks"
+			}
+			id: "2DC40690A3FB4686"
+			tasks: [{
+				id: "3858291BE2FB8807"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(kubejs:materia_planks)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -5.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "kubejs:white_materia_brick"
+			}
+			id: "79941ED9754E3C6A"
+			tasks: [{
+				id: "04A5A0B4C1484C5A"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(kubejs:materia_brick)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -4.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "kubejs:white_matercrete"
+			}
+			id: "71B7A0836C61CBF0"
+			tasks: [{
+				id: "3F9C150184B4173A"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(kubejs:matercrete)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "kubejs:white_materia_window"
+			}
+			id: "2B25338B87A36F30"
+			tasks: [{
+				id: "1928C264FFD9FE90"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(kubejs:materia_window)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "kubejs:white_materia_lamp"
+			}
+			id: "071C4A4B77385AC2"
+			tasks: [{
+				id: "05E8E06E334B3CC8"
+				item: { components: { "ftbfiltersystem:filter": "item_tag(kubejs:materia_lamp)" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "functionalstorage:framed_1"
+			}
+			id: "0EBFE26A96750FA6"
+			tasks: [{
+				id: "556132E0A1D63076"
+				item: { components: { "ftbfiltersystem:filter": "or(item(functionalstorage:framed_1)item(functionalstorage:framed_2)item(functionalstorage:framed_4))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "functionalstorage:framed_fluid_1"
+			}
+			id: "5115571D05597E84"
+			tasks: [{
+				id: "46A804E80C9EAC9D"
+				item: { components: { "ftbfiltersystem:filter": "or(item(functionalstorage:framed_fluid_1)item(functionalstorage:framed_fluid_2)item(functionalstorage:framed_fluid_4))" }, count: 1, id: "ftbfiltersystem:smart_filter" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 1.5d
+		}
+		{
+			id: "7CB20B3B2F8ED103"
+			tasks: [{
+				id: "7F68EE5068980BA6"
+				item: { count: 1, id: "minecraft:glass_pane" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			id: "1C835936916D7368"
+			tasks: [{
+				id: "2B74781621C7B926"
+				item: { count: 1, id: "minecraft:oak_door" }
+				type: "item"
+			}]
+			x: -5.0d
+			y: 3.0d
+		}
+		{
+			id: "7586645CA2AFE63B"
+			tasks: [{
+				id: "37FBE86075576382"
+				item: { count: 1, id: "minecraft:oak_trapdoor" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 3.0d
+		}
+		{
+			id: "12DE645DB22A36F4"
+			tasks: [{
+				id: "15C61039612F8E44"
+				item: { count: 1, id: "minecraft:oak_pressure_plate" }
+				type: "item"
+			}]
+			x: -2.5d
+			y: 3.0d
+		}
+		{
+			id: "6E012FB8F94C1EA0"
+			tasks: [{
+				id: "5A98AE13210BB742"
+				item: { count: 1, id: "minecraft:oak_button" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.0d
+		}
+		{
+			id: "4EA25E76EB93C31F"
+			tasks: [{
+				id: "21BCD887E5BF0D64"
+				item: { count: 1, id: "minecraft:oak_sign" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 3.0d
+		}
+		{
+			id: "564B0B8A20E68B8A"
+			tasks: [{
+				id: "203B8283BD5B2505"
+				item: { count: 1, id: "minecraft:barrel" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			id: "42FB0486C973D76C"
+			tasks: [{
+				id: "34397BF8CD978F1E"
+				item: { count: 1, id: "minecraft:chest" }
+				type: "item"
+			}]
+			x: 1.0d
+			y: 3.0d
+		}
+	]
+}

@@ -15,7 +15,7 @@
   "attentionList": {
     "folders": [
       {
-        "path": "config/ftbquests/quests/lang",
+        "path": "config/ftbquests/quests/",
         "ignoreDeletions": false
       }
     ],

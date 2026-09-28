@@ -1,0 +1,382 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_matrix"
+	group: ""
+	icon: {
+		id: "kubejs:rainbow_materia"
+	}
+	id: "0BD1CDFE30FE7DD3"
+	images: [
+		{
+			height: 5.0d
+			image: "kubejs:item/rainbow_materia"
+			rotation: 0.0d
+			width: 5.0d
+			x: -0.125d
+			y: 0.0d
+		}
+		{
+			height: 2.0d
+			image: "kubejs:textures/quest_book/matrix.png"
+			rotation: 0.0d
+			width: 14.0d
+			x: 0.0d
+			y: -6.5d
+		}
+		{
+			height: 2.0d
+			image: "kubejs:item/white_materia"
+			rotation: 15.0d
+			width: 2.0d
+			x: 1.057142857142857d
+			y: -4.75714285714286d
+		}
+		{
+			height: 1.5d
+			image: "kubejs:item/red_materia"
+			rotation: 25.0d
+			width: 1.5d
+			x: 5.057142857142864d
+			y: 1.8428571428571416d
+		}
+		{
+			height: 1.8d
+			image: "kubejs:item/gray_materia"
+			rotation: -20.0d
+			width: 1.8d
+			x: 4.114285714285714d
+			y: -2.9857142857142875d
+		}
+		{
+			height: 2.0d
+			image: "kubejs:item/orange_materia"
+			rotation: -30.0d
+			width: 2.0d
+			x: 4.282142857142858d
+			y: 3.4785714285714278d
+		}
+		{
+			height: 2.3d
+			image: "kubejs:item/blue_materia"
+			rotation: 20.0d
+			width: 2.3d
+			x: -5.346428571428575d
+			y: -0.9571428571428555d
+		}
+		{
+			height: 1.9d
+			image: "kubejs:item/brown_materia"
+			rotation: -10.0d
+			width: 1.9d
+			x: 5.5d
+			y: 0.5d
+		}
+		{
+			height: 1.3d
+			image: "kubejs:item/rainbow_materia"
+			rotation: -35.0d
+			width: 1.3d
+			x: 5.682142857142864d
+			y: -5.24285714285714d
+		}
+		{
+			height: 1.4d
+			image: "kubejs:item/rainbow_materia"
+			rotation: -40.0d
+			width: 1.4d
+			x: -6.5d
+			y: -6.0d
+		}
+		{
+			height: 2.0d
+			image: "kubejs:item/rainbow_materia"
+			rotation: 15.0d
+			width: 2.0d
+			x: -5.5d
+			y: -5.0d
+		}
+		{
+			height: 1.5d
+			image: "kubejs:item/rainbow_materia"
+			rotation: 15.0d
+			width: 1.5d
+			x: 6.5d
+			y: -6.5d
+		}
+		{
+			height: 1.7d
+			image: "kubejs:item/purple_materia"
+			rotation: -30.0d
+			width: 1.7d
+			x: -4.5d
+			y: -2.5d
+		}
+		{
+			height: 1.6d
+			image: "kubejs:item/magenta_materia"
+			rotation: 15.0d
+			width: 1.6d
+			x: -3.5d
+			y: -4.0d
+		}
+		{
+			height: 2.0d
+			image: "kubejs:item/pink_materia"
+			rotation: -15.0d
+			width: 2.0d
+			x: -1.5750000000000028d
+			y: -4.614285714285714d
+		}
+		{
+			height: 1.75d
+			image: "kubejs:item/cyan_materia"
+			rotation: -15.0d
+			width: 1.75d
+			x: -4.5d
+			y: 3.0d
+		}
+		{
+			height: 2.2d
+			image: "kubejs:item/green_materia"
+			rotation: 20.0d
+			width: 2.2d
+			x: -2.5d
+			y: 4.5d
+		}
+		{
+			height: 2.0d
+			image: "kubejs:item/lime_materia"
+			rotation: 45.0d
+			width: 2.0d
+			x: -0.2321428571428612d
+			y: 5.192857142857143d
+		}
+		{
+			height: 2.0d
+			image: "kubejs:item/black_materia"
+			rotation: 15.0d
+			width: 2.0d
+			x: 5.024999999999999d
+			y: -1.2249999999999943d
+		}
+		{
+			height: 1.4d
+			image: "kubejs:item/light_gray_materia"
+			rotation: -20.0d
+			width: 1.4d
+			x: 2.825000000000003d
+			y: -4.396428571428565d
+		}
+		{
+			height: 1.8d
+			image: "kubejs:item/light_blue_materia"
+			rotation: 15.0d
+			width: 1.8d
+			x: -5.146428571428572d
+			y: 1.1464285714285793d
+		}
+		{
+			height: 1.6d
+			image: "kubejs:item/yellow_materia"
+			rotation: -35.0d
+			width: 1.6d
+			x: 2.2250000000000014d
+			y: 4.717857142857149d
+		}
+	]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"59DC237F396768E4"
+				"36CD51CB4CEDE44A"
+				"1CECA76C6DB34FD0"
+				"5D5BD177C14633A0"
+				"4D8B421A3CF1CC6B"
+				"62627471041708C9"
+				"6EFAE9B21D5F7659"
+				"16FB4ACC34CE3937"
+				"72E2BB9F26BFBD8D"
+				"40C7BC5F47AE64E6"
+				"452749D5D12656C0"
+				"2BF1AF0F9CA931C1"
+				"48358E6736BDE237"
+				"7DCB3A34EE08750B"
+				"48070E14B4BFED52"
+				"4F5C79018B874D45"
+			]
+			icon_scale: 1.5d
+			id: "75B815E9319784C3"
+			size: 2.0d
+			tasks: [{
+				id: "5FAD81795282BE90"
+				item: { count: 1, id: "kubejs:rainbow_materia" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			id: "40C7BC5F47AE64E6"
+			tasks: [{
+				id: "6F9C66C427F68C90"
+				item: { count: 1, id: "kubejs:white_materia" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			id: "7DCB3A34EE08750B"
+			tasks: [{
+				id: "6FE819ABB5498562"
+				item: { count: 1, id: "kubejs:light_gray_materia" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.5d
+		}
+		{
+			id: "36CD51CB4CEDE44A"
+			tasks: [{
+				id: "1C1AFA493AF1A1BF"
+				item: { count: 1, id: "kubejs:gray_materia" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: -3.0d
+		}
+		{
+			id: "48358E6736BDE237"
+			tasks: [{
+				id: "23ED2B7DB2F0D5EF"
+				item: { count: 1, id: "kubejs:brown_materia" }
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			id: "452749D5D12656C0"
+			tasks: [{
+				id: "22934CF4A77720D8"
+				item: { count: 1, id: "kubejs:black_materia" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			id: "5D5BD177C14633A0"
+			tasks: [{
+				id: "3952F7E1DE788938"
+				item: { count: 1, id: "kubejs:red_materia" }
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			id: "62627471041708C9"
+			tasks: [{
+				id: "76B896B4D823530C"
+				item: { count: 1, id: "kubejs:orange_materia" }
+				type: "item"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			id: "6EFAE9B21D5F7659"
+			tasks: [{
+				id: "4212307098637635"
+				item: { count: 1, id: "kubejs:yellow_materia" }
+				type: "item"
+			}]
+			x: 1.5d
+			y: 3.5d
+		}
+		{
+			id: "2BF1AF0F9CA931C1"
+			tasks: [{
+				id: "4D68F8A4AFACF202"
+				item: { count: 1, id: "kubejs:lime_materia" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			id: "59DC237F396768E4"
+			tasks: [{
+				id: "5BA5B2AB9B1F4758"
+				item: { count: 1, id: "kubejs:green_materia" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: 3.5d
+		}
+		{
+			id: "48070E14B4BFED52"
+			tasks: [{
+				id: "39A27CE246D4FABE"
+				item: { count: 1, id: "kubejs:cyan_materia" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: 3.0d
+		}
+		{
+			id: "16FB4ACC34CE3937"
+			tasks: [{
+				id: "54F2B498296EA55D"
+				item: { count: 1, id: "kubejs:light_blue_materia" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			id: "1CECA76C6DB34FD0"
+			tasks: [{
+				id: "54026BE61A3280A4"
+				item: { count: 1, id: "kubejs:blue_materia" }
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			id: "4D8B421A3CF1CC6B"
+			tasks: [{
+				id: "3C449AA565F4C093"
+				item: { count: 1, id: "kubejs:purple_materia" }
+				type: "item"
+			}]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			id: "72E2BB9F26BFBD8D"
+			tasks: [{
+				id: "473D61F298C62F7B"
+				item: { count: 1, id: "kubejs:magenta_materia" }
+				type: "item"
+			}]
+			x: -3.0d
+			y: -3.0d
+		}
+		{
+			id: "4F5C79018B874D45"
+			tasks: [{
+				id: "623BE4F00E02456C"
+				item: { count: 1, id: "kubejs:pink_materia" }
+				type: "item"
+			}]
+			x: -1.5d
+			y: -3.5d
+		}
+	]
+}

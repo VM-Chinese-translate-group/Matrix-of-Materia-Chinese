@@ -1,0 +1,324 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "chapter_3__totally_not_oil"
+	group: "18F50C423931A3D8"
+	icon: {
+		id: "kubejs:black_materia"
+	}
+	id: "668DDF4B2B5451C8"
+	images: [
+		{
+			height: 3.0d
+			image: "kubejs:textures/quest_book/chapter_three.png"
+			rotation: 0.0d
+			width: 10.6d
+			x: 3.0d
+			y: -0.5d
+		}
+		{
+			height: 2.0d
+			image: "kubejs:item/black_materia"
+			rotation: 15.0d
+			width: 2.0d
+			x: -2.1571428571428584d
+			y: -1.37142857142857d
+		}
+		{
+			height: 1.6d
+			image: "kubejs:item/yellow_materia"
+			rotation: -35.0d
+			width: 1.6d
+			x: 8.24285714285714d
+			y: -1.37142857142857d
+		}
+		{
+			height: 1.8d
+			image: "kubejs:item/light_blue_materia"
+			rotation: 15.0d
+			width: 1.8d
+			x: 8.042857142857144d
+			y: 0.34285714285714164d
+		}
+		{
+			height: 1.4d
+			image: "kubejs:item/light_gray_materia"
+			rotation: -20.0d
+			width: 1.4d
+			x: -2.1571428571428513d
+			y: 0.4285714285714306d
+		}
+	]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"74EB7A3313EB1606"
+				"1EB7939C31D9D61F"
+				"639C3993D400167E"
+				"26B37CE45636BC64"
+				"2A026945869DD9D0"
+			]
+			icon: {
+				id: "kubejs:light_gray_materia"
+			}
+			id: "5DD96C53235DF37E"
+			rewards: [
+				{
+					id: "28D8DD2C7E897159"
+					item: {
+						count: 1
+						id: "kubejs:room_key"
+					}
+					type: "item"
+				}
+				{
+					id: "28239B92D40360EA"
+					item: {
+						components: {
+							"trofers:trophy": "trofers:ch_three"
+						}
+						count: 1
+						id: "trofers:large_pillar"
+					}
+					type: "item"
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					consume_items: true
+					count: 64L
+					id: "7EF950E25FF2ABB4"
+					item: { count: 1, id: "kubejs:light_gray_materia" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "75286399BA907CD9"
+					item: { count: 1, id: "kubejs:light_blue_materia" }
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 64L
+					id: "05FCD037DAD1341D"
+					item: { count: 1, id: "kubejs:yellow_materia" }
+					type: "item"
+				}
+			]
+			x: 4.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["217A4A4C7F23E64C"]
+			icon: {
+				components: {
+					"custommachinery:machine": "custommachinery:liquid_drill"
+				}
+				id: "custommachinery:custom_machine_item"
+			}
+			id: "303C5E7B09936986"
+			shape: "hexagon"
+			tasks: [
+				{
+					icon: {
+						id: "kubejs:black_materia_deposit"
+					}
+					id: "4028D630BA617391"
+					observe_type: 0
+					timer: 0L
+					to_observe: "kubejs:black_materia_deposit"
+					type: "observation"
+				}
+				{
+					id: "54B441047C1F28D3"
+					item: { components: { "custommachinery:machine": "custommachinery:liquid_drill" }, count: 1, id: "custommachinery:custom_machine_item" }
+					match_components: "strict"
+					type: "item"
+				}
+			]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["18B9447CE25E4840"]
+			id: "565614259DD6671B"
+			shape: "hexagon"
+			tasks: [{
+				id: "7710C02CF84B8FB2"
+				item: { components: { "custommachinery:machine": "custommachinery:distillery" }, count: 1, id: "custommachinery:custom_machine_item" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"18B9447CE25E4840"
+				"7EB235939DBB3FC8"
+			]
+			id: "6C6E687A105AA010"
+			shape: "hexagon"
+			tasks: [{
+				id: "73160BAAEEFDEDC4"
+				item: { components: { "custommachinery:machine": "custommachinery:chemical_reactor" }, count: 1, id: "custommachinery:custom_machine_item" }
+				match_components: "strict"
+				type: "item"
+			}]
+			x: 1.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"565614259DD6671B"
+				"6C6E687A105AA010"
+			]
+			icon: {
+				id: "kubejs:crude_bucket"
+			}
+			id: "0C280E4860A4787B"
+			shape: "hexagon"
+			tasks: [{
+				id: "616B562250D5733F"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0C280E4860A4787B"]
+			icon: {
+				id: "kubejs:fuel_gas_bucket"
+			}
+			id: "639C3993D400167E"
+			shape: "hexagon"
+			tasks: [{
+				id: "6C4B8F26F01DDC16"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["0C280E4860A4787B"]
+			icon: {
+				id: "kubejs:sulfuric_slurry_bucket"
+			}
+			id: "2A026945869DD9D0"
+			shape: "hexagon"
+			tasks: [{
+				id: "2A24FFEC3A522530"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0C280E4860A4787B"]
+			icon: {
+				id: "kubejs:heavy_sludge_bucket"
+			}
+			id: "26B37CE45636BC64"
+			shape: "hexagon"
+			tasks: [{
+				id: "4F87C73AFC66BD6D"
+				type: "checkmark"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"1F03A63CA9BCFD94"
+				"6B16A025FC90519B"
+			]
+			id: "68D67B77A76FC144"
+			shape: "hexagon"
+			tasks: [{
+				id: "41563CC8F6599EC5"
+				item: { count: 1, id: "kubejs:composite_polymer_bar" }
+				type: "item"
+			}]
+			x: 7.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5DD96C53235DF37E"]
+			id: "6B16A025FC90519B"
+			shape: "rsquare"
+			tasks: [{
+				id: "4EB6C89FEB934D4C"
+				item: { count: 1, id: "kubejs:yellow_polymer_bar" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5DD96C53235DF37E"]
+			id: "1F03A63CA9BCFD94"
+			shape: "rsquare"
+			tasks: [{
+				id: "13677D8735E8FEF2"
+				item: { count: 1, id: "kubejs:blue_polymer_bar" }
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["303C5E7B09936986"]
+			icon: {
+				id: "kubejs:chemically_inert_casing"
+			}
+			id: "18B9447CE25E4840"
+			shape: "hexagon"
+			tasks: [
+				{
+					id: "49326E5E3127FD42"
+					item: { count: 1, id: "kubejs:insulated_wire" }
+					type: "item"
+				}
+				{
+					id: "4F9F949787B1B846"
+					item: { count: 1, id: "kubejs:chemically_inert_casing" }
+					type: "item"
+				}
+				{
+					id: "29239E6877318B4E"
+					item: { count: 1, id: "kubejs:improved_circuit" }
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["639C3993D400167E"]
+			id: "313E68FFA16B245D"
+			tasks: [{
+				id: "71B9A6639E77CDBB"
+				item: { components: { "custommachinery:machine": "custommachinery:liquid_burner" }, count: 1, id: "custommachinery:custom_machine_item" }
+				type: "item"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["303C5E7B09936986"]
+			id: "7EB235939DBB3FC8"
+			tasks: [{
+				id: "4805121DC87C170A"
+				item: { count: 1, id: "curvy_pipes:energy_pipe" }
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+	]
+}
