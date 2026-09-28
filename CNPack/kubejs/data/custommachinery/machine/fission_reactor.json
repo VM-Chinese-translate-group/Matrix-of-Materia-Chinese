@@ -1,0 +1,227 @@
+{
+  "name": {
+    "text": {
+      "translate": "Fission Reactor"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "relative": true,
+        "sound": "actuallyadditions:coffee_machine",
+        "volume": 0.67,
+        "pitch": 0.12
+      },
+      "custommachinery:block": "custommachinery:machine/fission_reactor_on#standalone",
+      "custommachinery:hardness": 1.6578947
+    },
+    "custommachinery:block": "custommachinery:machine/fission_reactor#standalone",
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "components": [
+    {
+      "type": "custommachinery:energy",
+      "config": {
+        "TOP": "OUTPUT",
+        "BOTTOM": "OUTPUT",
+        "FRONT": "OUTPUT",
+        "RIGHT": "OUTPUT",
+        "BACK": "OUTPUT",
+        "LEFT": "OUTPUT",
+        "output": true
+      },
+      "capacity": 100000
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "max_output": 0,
+      "id": "finput1",
+      "capacity": 4000
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "max_output": 0,
+      "id": "finput2",
+      "capacity": 4000
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "output",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "max_input": 0,
+      "id": "foutput1",
+      "capacity": 4000
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "output",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "max_input": 0,
+      "id": "foutput2",
+      "capacity": 4000
+    },
+    {
+      "type": "custommachinery:item",
+      "whitelist": [
+        "kubejs:basic_heat_exchanger",
+        "kubejs:improved_heat_exchanger",
+        "kubejs:advanced_heat_exchanger"
+      ],
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "id": "iinput1"
+    },
+    {
+      "type": "custommachinery:item",
+      "whitelist": [
+        "kubejs:reactor_core",
+        "kubejs:generator_reactor_core",
+        "kubejs:byproduct_reactor_core"
+      ],
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "id": "iinput2"
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "type": "custommachinery:config",
+      "x": 40,
+      "y": 80
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 200,
+      "y": 33
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "finput1",
+      "x": 67,
+      "y": 44
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "finput2",
+      "x": 85,
+      "y": 44
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "foutput1",
+      "x": 153,
+      "y": 44
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "foutput2",
+      "x": 171,
+      "y": 44
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "x": 47,
+      "y": 103
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 124,
+      "y": 58
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "iinput1",
+      "x": 103,
+      "y": 52,
+      "ghost": {
+        "items": {
+          "item": "kubejs:basic_heat_exchanger"
+        },
+        "color": {
+          "alpha": 0.49803922,
+          "red": 0.0,
+          "green": 0.0,
+          "blue": 0.0
+        }
+      }
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "iinput2",
+      "x": 103,
+      "y": 70,
+      "ghost": {
+        "items": {
+          "item": "kubejs:reactor_core"
+        },
+        "color": {
+          "alpha": 0.49803922,
+          "red": 0.0,
+          "green": 0.0,
+          "blue": 0.0
+        }
+      }
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 201,
+      "y": 83
+    }
+  ],
+  "tooltips": {
+    "text": {
+      "translate": "Requires 20 Radiation Proof Casings in the 3x3x3 area around it."
+    }
+  }
+}

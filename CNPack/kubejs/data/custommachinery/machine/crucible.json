@@ -1,0 +1,128 @@
+{
+  "name": {
+    "text": {
+      "translate": "Crucible"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "sound": "minecraft:block.brewing_stand.brew",
+        "volume": 0.1
+      },
+      "custommachinery:block": "custommachinery:machine/crucible_on#standalone",
+      "custommachinery:light": 15
+    },
+    "custommachinery:block": "custommachinery:machine/crucible#standalone",
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "components": [
+    {
+      "type": "custommachinery:energy",
+      "config": {
+        "TOP": "INPUT",
+        "BOTTOM": "INPUT",
+        "FRONT": "INPUT",
+        "RIGHT": "INPUT",
+        "BACK": "INPUT",
+        "LEFT": "INPUT",
+        "input": true
+      },
+      "capacity": 10000
+    },
+    {
+      "type": "custommachinery:item",
+      "max_output": 0,
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "id": "input1",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "max_output": 0,
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "id": "input2",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "id": "output1",
+      "mode": "output",
+      "max_input": 0
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 200,
+      "height": 150
+    },
+    {
+      "type": "custommachinery:config",
+      "x": 176,
+      "y": 4
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 19,
+      "y": 21
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "x": 19,
+      "y": 67
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 96,
+      "y": 35
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input1",
+      "x": 53,
+      "y": 34
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input2",
+      "x": 72,
+      "y": 34
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output1",
+      "x": 130,
+      "y": 34
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 3,
+      "y": 3
+    }
+  ]
+}

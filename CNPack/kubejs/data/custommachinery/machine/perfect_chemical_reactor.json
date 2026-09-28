@@ -1,0 +1,33 @@
+{
+  "name": {
+    "text": {
+      "translate": "Perfect Chemical Reactor"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "relative": true,
+        "sound": "actuallyadditions:coffee_machine",
+        "volume": 0.67,
+        "pitch": 0.12
+      },
+      "custommachinery:block": "custommachinery:machine/perfect_chemical_reactor_on#standalone",
+      "custommachinery:hardness": 1.6578947
+    },
+    "custommachinery:block": "custommachinery:machine/perfect_chemical_reactor#standalone",
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "parent": "custommachinery:chemical_reactor",
+  "processor": {
+    "type": "custommachinery:machine",
+    "amount": 2
+  },
+  "tooltips": {
+    "text": {
+      "translate": "Requires two Chemically Inert Casings, one directly above it and one directly below it."
+    }
+  }
+}

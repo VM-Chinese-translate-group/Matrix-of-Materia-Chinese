@@ -1,0 +1,26 @@
+{
+  "name": {
+    "text": {
+      "translate": "Perfect Manufactory"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "sound": "actuallyadditions:crusher",
+        "volume": 0.09
+      },
+      "custommachinery:block": "custommachinery:machine/perfect_manufactory_on#standalone",
+      "custommachinery:light": 15
+    },
+    "custommachinery:block": "custommachinery:machine/perfect_manufactory#standalone",
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "parent": "custommachinery:precision_manufactory",
+  "processor": {
+    "type": "custommachinery:machine",
+    "amount": 2
+  }
+}

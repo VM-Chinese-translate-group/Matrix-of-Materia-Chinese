@@ -1,0 +1,33 @@
+{
+  "name": {
+    "text": {
+      "translate": "Perfect Distillery"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "relative": true,
+        "sound": "actuallyadditions:coffee_machine",
+        "volume": 0.67,
+        "pitch": 0.12
+      },
+      "custommachinery:block": "custommachinery:machine/perfect_distillery_on#standalone",
+      "custommachinery:hardness": 1.6578947
+    },
+    "custommachinery:block": "custommachinery:machine/perfect_distillery#standalone",
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "parent": "custommachinery:distillery",
+  "processor": {
+    "type": "custommachinery:machine",
+    "amount": 2
+  },
+  "tooltips": {
+    "text": {
+      "translate": "Requires a number of Chemically Inert Casings on top equal to or greater than the number of outputs in the recipe it is performing."
+    }
+  }
+}

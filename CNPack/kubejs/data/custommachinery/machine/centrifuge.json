@@ -1,0 +1,123 @@
+{
+  "name": {
+    "text": {
+      "translate": "Centrifuge"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "sound": "actuallyadditions:crusher",
+        "volume": 0.01,
+        "pitch": 4.43
+      },
+      "custommachinery:block": "custommachinery:machine/centrifuge_on#standalone"
+    },
+    "custommachinery:block": "custommachinery:machine/centrifuge#standalone",
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "components": [
+    {
+      "type": "custommachinery:energy",
+      "config": {
+        "TOP": "INPUT",
+        "BOTTOM": "INPUT",
+        "FRONT": "INPUT",
+        "RIGHT": "INPUT",
+        "BACK": "INPUT",
+        "LEFT": "INPUT",
+        "input": true
+      },
+      "capacity": 10000
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "max_output": 0,
+      "id": "input",
+      "capacity": 4000
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "output",
+      "config": {
+        "TOP": "OUTPUT",
+        "BOTTOM": "OUTPUT",
+        "FRONT": "OUTPUT",
+        "RIGHT": "OUTPUT",
+        "BACK": "OUTPUT",
+        "LEFT": "OUTPUT"
+      },
+      "max_input": 0,
+      "id": "output1",
+      "capacity": 4000
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "output",
+      "config": {
+        "TOP": "OUTPUT",
+        "BOTTOM": "OUTPUT",
+        "FRONT": "OUTPUT",
+        "RIGHT": "OUTPUT",
+        "BACK": "OUTPUT",
+        "LEFT": "OUTPUT"
+      },
+      "max_input": 0,
+      "id": "output2",
+      "capacity": 4000
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "type": "custommachinery:config",
+      "x": 46,
+      "y": 81
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 47,
+      "y": 34
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "input",
+      "x": 82,
+      "y": 39
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "output1",
+      "x": 138,
+      "y": 39
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "output2",
+      "x": 156,
+      "y": 39
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "x": 47,
+      "y": 103
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 107,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 192,
+      "y": 83
+    }
+  ]
+}

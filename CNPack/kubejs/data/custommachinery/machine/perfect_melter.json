@@ -1,0 +1,25 @@
+{
+  "name": {
+    "text": {
+      "translate": "Perfect Melter"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "sound": "minecraft:block.lava.ambient",
+        "volume": 0.01
+      },
+      "custommachinery:block": "custommachinery:machine/perfect_melter_on#standalone"
+    },
+    "custommachinery:block": "custommachinery:machine/perfect_melter#standalone",
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "parent": "custommachinery:melter",
+  "processor": {
+    "type": "custommachinery:machine",
+    "amount": 2
+  }
+}

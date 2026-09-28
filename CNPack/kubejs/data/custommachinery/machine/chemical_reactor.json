@@ -1,0 +1,197 @@
+{
+  "name": {
+    "text": {
+      "translate": "Chemical Reactor"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "relative": true,
+        "sound": "actuallyadditions:coffee_machine",
+        "volume": 0.67,
+        "pitch": 0.12
+      },
+      "custommachinery:block": "custommachinery:machine/chemical_reactor_on#standalone",
+      "custommachinery:hardness": 1.6578947
+    },
+    "custommachinery:block": "custommachinery:machine/chemical_reactor#standalone",
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "components": [
+    {
+      "type": "custommachinery:energy",
+      "config": {
+        "TOP": "INPUT",
+        "BOTTOM": "INPUT",
+        "FRONT": "INPUT",
+        "RIGHT": "INPUT",
+        "BACK": "INPUT",
+        "LEFT": "INPUT",
+        "input": true
+      },
+      "capacity": 10000
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "max_output": 0,
+      "id": "finput1",
+      "capacity": 4000
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "max_output": 0,
+      "id": "finput2",
+      "capacity": 4000
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "output",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "max_input": 0,
+      "id": "foutput1",
+      "capacity": 4000
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "output",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "max_input": 0,
+      "id": "foutput2",
+      "capacity": 4000
+    },
+    {
+      "type": "custommachinery:item",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "id": "iinput1",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "id": "iinput2",
+      "mode": "input"
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "type": "custommachinery:config",
+      "x": 40,
+      "y": 80
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 41,
+      "y": 33
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "finput1",
+      "x": 67,
+      "y": 44
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "finput2",
+      "x": 85,
+      "y": 44
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "foutput1",
+      "x": 153,
+      "y": 44
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "foutput2",
+      "x": 171,
+      "y": 44
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "x": 47,
+      "y": 103
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 124,
+      "y": 58
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "iinput1",
+      "x": 103,
+      "y": 52
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "iinput2",
+      "x": 103,
+      "y": 70
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 201,
+      "y": 83
+    }
+  ],
+  "tooltips": {
+    "text": {
+      "translate": "Requires two Chemically Inert Casings, one directly above it and one directly below it."
+    }
+  }
+}

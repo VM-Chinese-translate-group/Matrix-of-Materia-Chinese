@@ -1,0 +1,27 @@
+{
+  "name": {
+    "text": {
+      "translate": "Perfect Reformer"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "delay": 30,
+        "sound": "minecraft:item.bucket.empty",
+        "volume": 0.03,
+        "pitch": 0.03
+      },
+      "custommachinery:block": "custommachinery:machine/perfect_reformer_on#standalone"
+    },
+    "custommachinery:block": "custommachinery:machine/perfect_reformer#standalone",
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "parent": "custommachinery:reformer",
+  "processor": {
+    "type": "custommachinery:machine",
+    "amount": 2
+  }
+}

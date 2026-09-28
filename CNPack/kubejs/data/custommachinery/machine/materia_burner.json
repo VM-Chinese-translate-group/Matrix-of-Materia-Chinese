@@ -1,0 +1,89 @@
+{
+  "name": {
+    "text": {
+      "translate": "Materia Burner"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "sound": "minecraft:block.furnace.fire_crackle",
+        "volume": 1.22,
+        "pitch": 0.51
+      },
+      "custommachinery:block": "custommachinery:machine/materia_burner_on#standalone"
+    },
+    "custommachinery:block": "custommachinery:machine/materia_burner#standalone",
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "components": [
+    {
+      "type": "custommachinery:energy",
+      "config": {
+        "output": true,
+        "TOP": "OUTPUT",
+        "BOTTOM": "OUTPUT",
+        "FRONT": "OUTPUT",
+        "RIGHT": "OUTPUT",
+        "BACK": "OUTPUT",
+        "LEFT": "OUTPUT"
+      },
+      "capacity": 1000,
+      "max_input": 0
+    },
+    {
+      "type": "custommachinery:item",
+      "max_output": 0,
+      "config": {
+        "TOP": "INPUT",
+        "BOTTOM": "INPUT",
+        "FRONT": "INPUT",
+        "RIGHT": "INPUT",
+        "BACK": "INPUT",
+        "LEFT": "INPUT"
+      },
+      "id": "input",
+      "mode": "input"
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "type": "custommachinery:config",
+      "x": 46,
+      "y": 81
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 154,
+      "y": 38
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "x": 47,
+      "y": 103
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 116,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input",
+      "x": 84,
+      "y": 52
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 68,
+      "y": 83
+    }
+  ]
+}

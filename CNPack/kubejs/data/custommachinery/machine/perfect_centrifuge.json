@@ -1,0 +1,27 @@
+{
+  "name": {
+    "text": {
+      "translate": "Perfect Centrifuge"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "sound": "actuallyadditions:crusher",
+        "volume": 0.01,
+        "pitch": 4.43
+      },
+      "custommachinery:block": "custommachinery:machine/perfect_centrifuge_on#standalone"
+    },
+    "custommachinery:block": "custommachinery:machine/perfect_centrifuge#standalone",
+    
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "parent": "custommachinery:centrifuge",
+  "processor": {
+    "type": "custommachinery:machine",
+    "amount": 2
+  }
+}

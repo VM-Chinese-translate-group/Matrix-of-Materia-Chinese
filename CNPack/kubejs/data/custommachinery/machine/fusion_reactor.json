@@ -1,0 +1,211 @@
+{
+  "name": {
+    "text": {
+      "translate": "Fusion Reactor"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "sound": "actuallyadditions:coffee_machine",
+        "volume": 0.67,
+        "pitch": 0.12
+      },
+      "custommachinery:block": "custommachinery:machine/fusion_reactor_on#standalone",
+      "custommachinery:hardness": 1.6578947
+    },
+    "custommachinery:block": "custommachinery:machine/fusion_reactor#standalone",
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "components": [
+    {
+      "type": "custommachinery:energy",
+      "config": {
+        "TOP": "INPUT",
+        "BOTTOM": "INPUT",
+        "FRONT": "INPUT",
+        "RIGHT": "INPUT",
+        "BACK": "INPUT",
+        "LEFT": "INPUT",
+        "input": true
+      },
+      "capacity": 10000
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "max_output": 0,
+      "id": "finput1",
+      "capacity": 4000
+    },
+    {
+      "type": "custommachinery:item",
+      "max_output": 0,
+      "whitelist": [
+        "kubejs:white_materia",
+        "kubejs:light_gray_materia",
+        "kubejs:gray_materia",
+        "kubejs:black_materia",
+        "kubejs:brown_materia",
+        "kubejs:red_materia",
+        "kubejs:orange_materia",
+        "kubejs:yellow_materia",
+        "kubejs:lime_materia",
+        "kubejs:green_materia",
+        "kubejs:cyan_materia",
+        "kubejs:light_blue_materia",
+        "kubejs:blue_materia",
+        "kubejs:purple_materia",
+        "kubejs:magenta_materia",
+        "kubejs:pink_materia"
+      ],
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "id": "iinput1",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "id": "ioutput1",
+      "max_input": 0
+    },
+    {
+      "type": "custommachinery:item",
+      "config": {
+        "TOP": "NONE",
+        "BOTTOM": "NONE",
+        "FRONT": "NONE",
+        "RIGHT": "NONE",
+        "BACK": "NONE",
+        "LEFT": "NONE"
+      },
+      "id": "ioutput2",
+      "max_input": 0
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "type": "custommachinery:config",
+      "x": 46,
+      "y": 80
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 47,
+      "y": 33
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "finput1",
+      "x": 85,
+      "y": 44
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "x": 47,
+      "y": 103
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 125,
+      "y": 59
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "iinput1",
+      "x": 104,
+      "y": 58,
+      "ghost": {
+        "items": {
+          "item": "kubejs:white_materia"
+        },
+        "color": {
+          "alpha": 0.49803922,
+          "red": 0.0,
+          "green": 0.0,
+          "blue": 0.0
+        }
+      }
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "ioutput1",
+      "x": 154,
+      "y": 58,
+      "ghost": {
+        "items": {
+          "item": "kubejs:rainbow_materia"
+        },
+        "color": {
+          "alpha": 0.4392157,
+          "red": 0.33333334,
+          "green": 0.33333334,
+          "blue": 0.33333334
+        }
+      }
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "ioutput2",
+      "x": 172,
+      "y": 58,
+      "ghost": {
+        "items": {
+          "item": "kubejs:rainbow_materia"
+        },
+        "color": {
+          "alpha": 0.4392157,
+          "red": 0.33333334,
+          "green": 0.33333334,
+          "blue": 0.33333334
+        }
+      }
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 192,
+      "y": 83
+    }
+  ],
+  "tooltips": [
+    {
+      "text": {
+        "translate": "Requires 20 Perfect Casings in the 3x3x3 area around it."
+      }
+    },
+    {
+      "text": {
+        "translate": "Materia must be input in color order (clockwise around the matrix)."
+      }
+    }
+  ]
+}

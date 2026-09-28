@@ -1,0 +1,29 @@
+{
+  "name": {
+    "text": {
+      "translate": "Perfect Mixer"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "sound": "actuallyadditions:coffee_machine",
+        "volume": 0.03,
+        "pitch": 0.6
+      },
+      "custommachinery:block": "custommachinery:machine/perfect_mixer_on#standalone"
+    },
+    "custommachinery:ambient_sound": {
+      "sound": "minecraft:"
+    },
+    "custommachinery:block": "custommachinery:machine/perfect_mixer#standalone",
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "parent": "custommachinery:mixer",
+  "processor": {
+    "type": "custommachinery:machine",
+    "amount": 2
+  }
+}

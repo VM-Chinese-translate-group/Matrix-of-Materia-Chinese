@@ -1,0 +1,102 @@
+{
+  "name": {
+    "text": {
+      "translate": "Reformer"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "delay": 30,
+        "sound": "minecraft:item.bucket.empty",
+        "volume": 0.03,
+        "pitch": 0.03
+      },
+      "custommachinery:block": "custommachinery:machine/reformer_on#standalone"
+    },
+    "custommachinery:block": "custommachinery:machine/reformer#standalone",
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "components": [
+    {
+      "type": "custommachinery:energy",
+      "config": {
+        "TOP": "INPUT",
+        "BOTTOM": "INPUT",
+        "FRONT": "INPUT",
+        "RIGHT": "INPUT",
+        "BACK": "INPUT",
+        "LEFT": "INPUT",
+        "input": true
+      },
+      "capacity": 5000
+    },
+    {
+      "type": "custommachinery:fluid",
+      "mode": "input",
+      "max_output": 0,
+      "id": "input",
+      "capacity": 4000
+    },
+    {
+      "type": "custommachinery:item",
+      "config": {
+        "TOP": "OUTPUT",
+        "BOTTOM": "OUTPUT",
+        "FRONT": "OUTPUT",
+        "RIGHT": "OUTPUT",
+        "BACK": "OUTPUT",
+        "LEFT": "OUTPUT"
+      },
+      "id": "output",
+      "mode": "output",
+      "max_input": 0
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "type": "custommachinery:config",
+      "x": 46,
+      "y": 81
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 47,
+      "y": 34
+    },
+    {
+      "type": "custommachinery:fluid",
+      "id": "input",
+      "x": 89,
+      "y": 39
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "x": 47,
+      "y": 103
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 116,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output",
+      "x": 149,
+      "y": 52
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 192,
+      "y": 83
+    }
+  ]
+}

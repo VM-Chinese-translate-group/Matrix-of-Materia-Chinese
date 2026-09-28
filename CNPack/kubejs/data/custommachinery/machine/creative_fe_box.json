@@ -1,0 +1,51 @@
+{
+  "name": {
+    "text": {
+      "translate": "creative_fe_box"
+    }
+  },
+  "appearance": {
+    "custommachinery:block": "minecraft:chorus_flower",
+    "custommachinery:color": 11141290
+  },
+  "components": {
+    "type": "custommachinery:energy",
+    "config": {
+      "output": true,
+      "TOP": "OUTPUT",
+      "BOTTOM": "OUTPUT",
+      "FRONT": "OUTPUT",
+      "RIGHT": "OUTPUT",
+      "BACK": "OUTPUT",
+      "LEFT": "OUTPUT"
+    },
+    "capacity": 100000
+  },
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "type": "custommachinery:config",
+      "x": 138,
+      "y": 106
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 61,
+      "y": 34
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 115,
+      "y": 47
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 96,
+      "y": 71
+    }
+  ]
+}

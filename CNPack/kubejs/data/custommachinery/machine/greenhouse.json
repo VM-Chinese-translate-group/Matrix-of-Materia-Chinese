@@ -1,0 +1,139 @@
+{
+  "name": {
+    "text": {
+      "translate": "Greenhouse"
+    }
+  },
+  "appearance": {
+    "running": {
+      "custommachinery:ambient_sound": {
+        "delay": 100,
+        "sound": "minecraft:item.bone_meal.use",
+        "volume": 0.04,
+        "pitch": 0.27
+      },
+      "custommachinery:block": "custommachinery:machine/greenhouse_on#standalone",
+      "custommachinery:color": 5635925
+    },
+    "custommachinery:ambient_sound": {
+      "sound": "minecraft:"
+    },
+    "custommachinery:block": "custommachinery:machine/greenhouse#standalone",
+    "custommachinery:hardness": 1,
+    "custommachinery:mining_level": "minecraft:needs_stone_tool",
+    "custommachinery:requires_tool": false
+  },
+  "components": [
+    {
+      "type": "custommachinery:energy",
+      "config": {
+        "TOP": "INPUT",
+        "BOTTOM": "INPUT",
+        "FRONT": "INPUT",
+        "RIGHT": "INPUT",
+        "BACK": "INPUT",
+        "LEFT": "INPUT",
+        "input": true
+      },
+      "capacity": 1000
+    },
+    {
+      "type": "custommachinery:item",
+      "config": {
+        "TOP": "OUTPUT",
+        "BOTTOM": "OUTPUT",
+        "FRONT": "OUTPUT",
+        "RIGHT": "OUTPUT",
+        "BACK": "OUTPUT",
+        "LEFT": "OUTPUT"
+      },
+      "id": "output1",
+      "mode": "output",
+      "max_input": 0
+    },
+    {
+      "type": "custommachinery:item",
+      "config": {
+        "TOP": "OUTPUT",
+        "BOTTOM": "OUTPUT",
+        "FRONT": "OUTPUT",
+        "RIGHT": "OUTPUT",
+        "BACK": "OUTPUT",
+        "LEFT": "OUTPUT"
+      },
+      "id": "output2",
+      "mode": "output",
+      "max_input": 0
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "type": "custommachinery:config",
+      "x": 47,
+      "y": 81
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 47,
+      "y": 30
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "x": 47,
+      "y": 103
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 91,
+      "y": 53
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output1",
+      "priority": 1,
+      "x": 119,
+      "y": 52,
+      "ghost": {
+        "items": {
+          "item": "actuallyadditions:canola"
+        },
+        "color": {
+          "alpha": 0.4,
+          "red": 0.0,
+          "green": 0.0,
+          "blue": 0.0
+        }
+      }
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output2",
+      "x": 137,
+      "y": 52,
+      "ghost": {
+        "items": {
+          "item": "actuallyadditions:canola_seeds"
+        }
+      }
+    },
+    {
+      "type": "custommachinery:status",
+      "x": 69,
+      "y": 83
+    }
+  ],
+  "processor": {
+    "type": "custommachinery:machine",
+    "cooldown": 1
+  },
+  "tooltips": {
+    "text": {
+      "translate": "Must be placed directly below the Barriers on the roof."
+    }
+  }
+}
