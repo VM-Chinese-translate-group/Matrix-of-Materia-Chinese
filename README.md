@@ -8,9 +8,9 @@
 
 ### 📌 汉化相关
 
-- **汉化项目**：[Paratranz](https://paratranz.cn/projects/项目)
+- **汉化项目**：[Paratranz](https://paratranz.cn/projects/20928)
 - **汉化发布**：[VM 汉化组官网](https://vmct-cn.top/modpacks/项目)
-- **译者名单**：[贡献者排行榜](https://paratranz.cn/projects/项目/leaderboard)
+- **译者名单**：[贡献者排行榜](https://paratranz.cn/projects/20928/leaderboard)
 
 # 📖 整合包介绍
 **Matrix of Materia** 是一款 1.21.1 短流程自动化谜题整合包，拥有大量自定义流程（少量内容来自 Actually Additions）。  
@@ -46,4 +46,4 @@
 最终章节。  
 在本章中，你需要将之前自动化的所有原质类型融合成彩虹原质，也是原质的最终形态。  
 本章给出了重做并且优化所有产线的理由，尤其是迭代过程中解锁的各种新处理线。  
-如果空间不足，你还能以高昂价格获得额外的救命房卡。
+如果空间不足，你还能以高昂价格获得额外的救命房间钥匙。
