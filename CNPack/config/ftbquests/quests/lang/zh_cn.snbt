@@ -13,8 +13,8 @@
 	chapter_group.6E3049D11D7C176F.title: "信息"
 	file.0000000000000001.title: "Matrix of Materia"
 	quest.00C810110A80E336.quest_desc: ["A type of Crystal Shard. It is used for making &lMagenta Materia&r."]
-	quest.018B5C01A9EF402F.quest_desc: ["&lCrystallized Oil&r can be created by throwing &lCrystallized Canola Seeds&r in &lRefined Canola Oil&r."]
-	quest.018B5C01A9EF402F.title: "Crystallizing Oil"
+	quest.018B5C01A9EF402F.quest_desc: ["&l晶化油&r可以通过将&l晶化油菜种子&r丢进&l精制菜籽油&r里来制作。"]
+	quest.018B5C01A9EF402F.title: "晶化油"
 	quest.01EEA8827D1501B6.quest_desc: [
 		"要想制造机器，你需要其他类型的&l原质&r。"
 		""
@@ -42,8 +42,8 @@
 	]
 	quest.0C280E4860A4787B.title: "Totally Not An Oil Line"
 	quest.0DC921DEFD3F2137.quest_desc: [
-		"&lOrange Materia&r is required for most fluid logistics at this stage of progression."
-		"For now it must be created manually but it can be easily automated later."
+		"在当前的游戏阶段中，大多数流体物流都需要&l橙色原质&r。"
+		"目前必须手动制造，但以后可以轻松实现其自动化。"
 	]
 	quest.0EBFE26A96750FA6.title: "镶框物品抽屉"
 	quest.104ABEDEF8D44350.title: "合成终端"
@@ -91,7 +91,7 @@
 	]
 	quest.1EB7939C31D9D61F.quest_desc: ["&l原质发电机&r可以将&l白色原质&r转化成能量。"]
 	quest.1F03A63CA9BCFD94.quest_desc: ["&lBlue Polymer Bars&r are similar to &lYellow Polymer Bars&r but are used in ways similar to &lOrange Materia&r."]
-	quest.217A4A4C7F23E64C.quest_desc: ["Useful for the creation of machines that can work with more advanced chemical processes."]
+	quest.217A4A4C7F23E64C.quest_desc: ["有助于制造能够处理更复杂化学处理的机器。"]
 	quest.26B37CE45636BC64.quest_desc: [
 		"&lHeavy Sludge&r's processing is heavily linked with &lFuel Gas&r as two of the outputs from its processing are used to turn the &lLight Fuel&r and &lHeavy Fuel&r you get from &lFuel Gas&r into better power sources."
 		""
@@ -99,11 +99,11 @@
 	]
 	quest.26B37CE45636BC64.title: "Heavy Sludge Processing"
 	quest.28EFB4FA1B7D13C6.quest_desc: [
-		"For some reason &lCanola&r is the only thing that grows here."
+		"因为一些原因，这里只能长出&l油菜&r。"
 		""
-		"This can be exploited to grow an infinite amount of it using a &lGreenhouse&r placed DIRECTLY below the barrier ceiling of any of your rooms."
+		"利用这一点，只要将&l温室&r直接放置在任意房间的屏障天花板正下方，就可以无限地培育它。"
 	]
-	quest.28EFB4FA1B7D13C6.title: "Greening My House"
+	quest.28EFB4FA1B7D13C6.title: "用绿色点缀房间"
 	quest.2A026945869DD9D0.quest_desc: [
 		"&lSulfuric Slurry&r has the most complicated processing line out of the three fluids but it results in two kinds of Materia."
 		""
@@ -126,8 +126,8 @@
 	quest.2BFAF8A0EC1DE905.title: "Lifeline 2"
 	quest.2C2C2555EB5DCDA6.quest_desc: ["Perfect Machines allow acces to creating &lRed&r, &lBlue&r, and &lGreen Crystal Shards&r through &lCrystal Slurry&r rather than the &lCrystallizer&r."]
 	quest.2C2C2555EB5DCDA6.title: "Chapter 4 Optimization"
-	quest.2D06FC7782CF333F.quest_desc: ["With &lBlue \\& Brown Materia&r automated you can move onto further processing."]
-	quest.2D06FC7782CF333F.title: "Fluid Mastery"
+	quest.2D06FC7782CF333F.quest_desc: ["借助&l蓝色与棕色原质&r，你可以进入到下一个流程阶段。"]
+	quest.2D06FC7782CF333F.title: "玩转流体"
 	quest.2DC40690A3FB4686.title: "原质木板"
 	quest.2EA1D47FE7608486.quest_desc: ["A type of Crystal Shard. It is used for making &lPink Materia&r."]
 	quest.302AB9D81CC5EF4B.quest_desc: ["使用&l白色与红色原质&r来制作。"]
@@ -220,8 +220,8 @@
 	quest.4AC7452BE64C462F.quest_desc: ["You may have to disable your polymer production for this."]
 	quest.4AC7452BE64C462F.title: "Lifeline 3"
 	quest.4B972891759DD16A.quest_desc: [
-		"Once you have &lCanola&r growing you will want to process it."
-		"This can be done with some simple machines such as the &lCanola Press&r and &lFermenting Barrel&r."
+		"一旦种植了&l油菜&r，你就会想把它处理掉的。"
+		"这可以通过一些简单的机器来实现，例如&l油菜压榨机&r和&l发酵桶&r。"
 	]
 	quest.4D8B421A3CF1CC6B.quest_desc: [
 		"&l紫色原质&r是一种具有奇特属性的原质，可通过炼金制造。"
@@ -300,16 +300,16 @@
 	quest.62627471041708C9.quest_desc: ["&l橙色原质&r多用于流体运输。"]
 	quest.62CC08DC76B16AD5.quest_desc: ["&lPerfect Wires&r are capable of sending both energy and information without any loss."]
 	quest.62E1F2BA89E07546.quest_desc: [
-		"With these new machines you should have all the tools you need to automate &lBlue Materia&r (as well as &lBrown Materia&r)."
+		"有了这些新机器，你应该已经拥有了自动化生产&l蓝色原质&l（以及&l棕色原质&l）所需的所有东西。"
 		""
-		"Note that this will likely require a second Cubic Materia setup as &lRed \\& Gray Materia&r can be used in the processing line."
-		"It is also recommended to automate &lOrange Materia&r here as well."
+		"请注意：可能需要制作第二个原质立方体处理，因为&l红色与灰色原质&r在此处理线也非常有用。"
+		"此外，建议在此处也将&l橙色原质&r自动化。"
 	]
-	quest.62E1F2BA89E07546.title: "Basics of Chemistry"
+	quest.62E1F2BA89E07546.title: "化学基本"
 	quest.639C3993D400167E.quest_desc: ["&lFuel Gas&r is the simplest of the three fluids to process, as all it takes is a distilling the &lFuel Gas&r and mixing the results with materials from your &lHeavy Sludge&r line."]
 	quest.639C3993D400167E.title: "Fuel Gas Processing"
-	quest.658947C9DFEC0ADA.quest_desc: ["The &lMelter&r and &lReformer&r are able to change the state of matter that your materia takes."]
-	quest.658947C9DFEC0ADA.title: "Manipulation of Matter"
+	quest.658947C9DFEC0ADA.quest_desc: ["&l熔融炉&l和&l流体成型室&l能够改变原质的物质状态。"]
+	quest.658947C9DFEC0ADA.title: "操纵物质"
 	quest.65CEA274944E314A.quest_desc: [
 		"The &lFusion Reactor&r is the only machine capable of creating &lRainbow Materia&r."
 		""
@@ -319,8 +319,8 @@
 	quest.669007C792637EC8.quest_desc: ["A type of Shard Crystal that can be automated. This one is light blue."]
 	quest.66CC9C8237A82FC0.quest_desc: ["The &lPerfect Circuit&r is the most advanced type of circuit capable of processing vast amounts of information at high speeds."]
 	quest.66CFEB21DDED0B33.quest_desc: ["&lRed Crystal Clusters&r can be created by crystallizing &lRedstone Dust&r or &lRed Crystal Shards&r with salt."]
-	quest.68A6D46D941C98D9.quest_desc: ["The &lMixer&r and &lCentrifuge&r are the most basic ways to process chemicals."]
-	quest.68A6D46D941C98D9.title: "Mixing and Seperation"
+	quest.68A6D46D941C98D9.quest_desc: ["&l搅拌机&r和&l离心机&r是处理化学品最基本的方法。"]
+	quest.68A6D46D941C98D9.title: "混合与分离"
 	quest.68D67B77A76FC144.quest_desc: ["&lComposite Polymer Bars&r will be heavily used in various machine and component recipes."]
 	quest.6AFE3E3B8B3CE6D2.quest_desc: [
 		"In order to build a &lFission Reactor&r you will need a way to house it."
@@ -381,7 +381,7 @@
 		"Note: The Perfect Distillery is optional for the &lAntimateria Quest&r."
 	]
 	quest.79CEAD9651434570.title: "Perfected Chemistry"
-	quest.7B08FD94B73358C4.quest_desc: ["The &lAtomic Reconstructer&r can reconstruct atoms. (Who even wrote this?)"]
+	quest.7B08FD94B73358C4.quest_desc: ["&l原子再构机&r可以再构原子。（这到底是谁写的？）"]
 	quest.7C245A55E69FE2EC.quest_desc: ["这些设备可用于实现&l原质立方体&r合成方法的自动化。"]
 	quest.7C245A55E69FE2EC.title: "世界交互"
 	quest.7CA88CDB2BA74716.quest_desc: ["While &lPure Water&r is finite (or as finite as anything made from Materia can be) regular old &lWater&r can make an infinite source in world."]
