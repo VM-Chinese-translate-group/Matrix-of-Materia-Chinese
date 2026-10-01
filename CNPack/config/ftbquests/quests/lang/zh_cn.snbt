@@ -6,7 +6,7 @@
 	chapter.31B563EB5FE1353E.title: "1 - 物流"
 	chapter.3859FF557BD10E88.title: "2 - 装饰"
 	chapter.5E8F7073B15616DD.title: "Chapter 5 - Staggering Reactors"
-	chapter.668DDF4B2B5451C8.title: "Chapter 3 - Totally Not Oil"
+	chapter.668DDF4B2B5451C8.title: "第三章 - 总之不是油"
 	chapter.70093605703D6CCD.title: "第一章 - 基础中的基础"
 	chapter.783928804E40322A.title: "第二章 - 流体动力"
 	chapter_group.18F50C423931A3D8.title: "流程"
@@ -31,16 +31,16 @@
 	quest.071C4A4B77385AC2.title: "原质灯"
 	quest.0864D4909E4FF02B.quest_desc: ["使用&l白色与灰色原质&r来制作。"]
 	quest.0C280E4860A4787B.quest_desc: [
-		"The &lBlack Materia/Crude&r processing line is a very complicated automation line."
-		"Here are a few notable tips that could help out:"
+		"&l黑色原质与粗液&r处理线是一个非常复杂的自动化线。"
+		"以下是一些值得参考的小技巧："
 		""
-		"- Centrifuging &lLiquid Black Materia&r creates &lLiquid White Materia&r and &lCrude&r. &lCrude&r has the same uses as &lLiquid Black Materia&r when it comes to this line."
+		"- 离心&l液态黑色原质&r就能得到&l液态白色原质&r和&l粗液&r。在此产线中&l粗液&r与&l液态黑色原质&r拥有相同的用途。"
 		""
-		"- It is recommended to build out each of the main lines from top to bottom. Or at least to set up processing for &lFuel Gas&r before &lHeavy Sludge&r."
+		"- 建议将每条主要生产线都按照从上到下的顺序逐步建造，至少也应该先搭建好&l燃气&r的处理线，再考虑&l重液污泥&r。设施。"
 		""
-		"- &lObservers&r can detect when your &lMateria Deposit&r resets."
+		"- &l侦测器&r可以检测到&l原质矿床&r被重置。"
 	]
-	quest.0C280E4860A4787B.title: "Totally Not An Oil Line"
+	quest.0C280E4860A4787B.title: "绝对不是石油处理线"
 	quest.0DC921DEFD3F2137.quest_desc: [
 		"在当前的游戏阶段中，大多数流体物流都需要&l橙色原质&r。"
 		"目前必须手动制造，但以后可以轻松实现其自动化。"
@@ -62,8 +62,8 @@
 		"正因其柔韧性，可以用于制造更强的流体管道。"
 	]
 	quest.18A0679FB9AA1915.title: "精致存储控制器"
-	quest.18B9447CE25E4840.quest_desc: ["In order to process &lBlack Materia&r you will need some better machines, and these machines need better components."]
-	quest.18B9447CE25E4840.title: "Blue Machinery"
+	quest.18B9447CE25E4840.quest_desc: ["要想制造&l黑色原质&r，就需要一些更强的机器，意味着需要更好的组件。"]
+	quest.18B9447CE25E4840.title: "蓝色机械"
 	quest.1ACBFC7F088CE32C.quest_desc: ["&lCoolant&r is required for certain reactor components."]
 	quest.1ACBFC7F088CE32C.title: "Coolant"
 	quest.1B6DD54613D1C579.quest_desc: [
@@ -90,14 +90,14 @@
 		"The &lFission Reactor&r requires 20 &lRadiation Proof Casings&r anywhere in the 3x3x3 cube around it in order to work."
 	]
 	quest.1EB7939C31D9D61F.quest_desc: ["&l原质发电机&r可以将&l白色原质&r转化成能量。"]
-	quest.1F03A63CA9BCFD94.quest_desc: ["&lBlue Polymer Bars&r are similar to &lYellow Polymer Bars&r but are used in ways similar to &lOrange Materia&r."]
+	quest.1F03A63CA9BCFD94.quest_desc: ["&l蓝色聚合物条&r与&l黄色聚合物条&r相似，但用途与&l橙色原质&类似。"]
 	quest.217A4A4C7F23E64C.quest_desc: ["有助于制造能够处理更复杂化学处理的机器。"]
 	quest.26B37CE45636BC64.quest_desc: [
-		"&lHeavy Sludge&r's processing is heavily linked with &lFuel Gas&r as two of the outputs from its processing are used to turn the &lLight Fuel&r and &lHeavy Fuel&r you get from &lFuel Gas&r into better power sources."
+		"&l重液污泥&r的处理流程与&l燃气&r密切相关，因为处理过程中产生的两种产物，可以用于将处理&l燃气&r获得的&l轻燃料&r和&l重燃料&r转化为能量利用效率更高的燃料。"
 		""
-		"&lResidue&r is the most interesting of the four outputs. It can be reprocessed to get a little bit of &lHeavy Sludge&r back but it will leave you with some &lResidue&r in the output of the centrifuge."
+		"&l残渣&r是这四种产物中最有趣的一种。它可以经过再处理，回收少量的&l重液污泥&r，但离心机的输出中仍会残留一些&l残渣&r。"
 	]
-	quest.26B37CE45636BC64.title: "Heavy Sludge Processing"
+	quest.26B37CE45636BC64.title: "重液污泥处理"
 	quest.28EFB4FA1B7D13C6.quest_desc: [
 		"因为一些原因，这里只能长出&l油菜&r。"
 		""
@@ -105,11 +105,11 @@
 	]
 	quest.28EFB4FA1B7D13C6.title: "用绿色点缀房间"
 	quest.2A026945869DD9D0.quest_desc: [
-		"&lSulfuric Slurry&r has the most complicated processing line out of the three fluids but it results in two kinds of Materia."
+		"&l硫化浆液&r在这三种流体中，拥有最复杂的处理线，不过它产出两种原质。"
 		""
-		"Maybe try to improve on your &lPure Water&r line from last chapter, as it is used here."
+		"也许可以尝试改进一下上一章搓的&l纯净水&r线，这里也会用到它。"
 	]
-	quest.2A026945869DD9D0.title: "Sulfuric Slurry Processing"
+	quest.2A026945869DD9D0.title: "硫化浆液处理"
 	quest.2B0C83C83D4F2ACB.quest_desc: [
 		"&lAntimateria&r is required for all &lFusion Reactor&r recipes."
 		""
@@ -132,26 +132,26 @@
 	quest.2EA1D47FE7608486.quest_desc: ["A type of Crystal Shard. It is used for making &lPink Materia&r."]
 	quest.302AB9D81CC5EF4B.quest_desc: ["使用&l白色与红色原质&r来制作。"]
 	quest.303C5E7B09936986.quest_desc: [
-		"&lBlack Materia&r is a very a unique form of Materia."
-		"Unlike other forms of Materia, rather than being processed from &lWhite Materia&r it must be drilled from its own deposit."
+		"&l黑色原质&r是一种非常独特的原质形态。"
+		"与其他的原质不同，它并非由&l白色原质&r加工而成，而是必须从独特的矿床中开采出来。"
 		""
-		"The &lBlack Materia Deposit&r can be created by atomically reconstructing a &lMateria Deposit&r."
-		"Once you have created a &lBlack Materia Deposit&r you will need a stronger drill as the basic one won't suffice."
+		"&l黑色原质矿床&r可以通过原子再构&l原质矿床&r制造。"
+		"得到&l黑色原质矿床&r后，你就需要一台更强的钻机了，基础的很明显不够用了。"
 		"{@pagebreak}"
-		"A &lLiquid-State Materia Driller&r is required to drill &lBlack Materia&r, note that it will produce &lLiquid Materia&r rather than &lSolid Materia&r as its name implies."
+		"需要使用&l液态原质钻机&r来钻取&l黑色原质&r，请注意，该机器只会产出&l液态原质&r。"
 		""
-		"&l&4WARNING:&r Not only does drilling &lBlack Materia&r requires the entire patch the drill is located on to be &lBlack Materia Deposits&r but it will occasionally return the Deposit to its original form."
+		"&l&4警告：&r不仅需要在&l黑色原质矿床&r上钻取&l黑色原质&r，机器运作过程中还有可能将其转变为原始形态的矿床！"
 	]
-	quest.303C5E7B09936986.quest_subtitle: "The USA Will Arive in 7 Days"
-	quest.303C5E7B09936986.title: "Definitely Not A Pumpjack"
+	quest.303C5E7B09936986.quest_subtitle: "将在七天内滋生霉菌"
+	quest.303C5E7B09936986.title: "这玩意肯定不是油钻"
 	quest.30F60E640CD9DDFB.quest_desc: [
 		"&l加工厂&r是最基础的加工机器。"
 		"只能把两个输入物品变成一个输出物品。"
 	]
 	quest.313E68FFA16B245D.quest_desc: [
-		"The &lLiquid Burner&r can be used to turn the results of the &lFuel Gas&r line into power."
+		"&l流体发电机&r可以将&l燃气&r线的产物变成电能，很神奇吧！"
 		""
-		"This should cover your power production for both this chapter and the next."
+		"这应该能够满足本章还有下一章的电能需求了。"
 	]
 	quest.313EC78D2E746F94.quest_desc: [
 		"&lPurple Materia&r is the next form of Materia you will obtain."
@@ -254,9 +254,9 @@
 	quest.54CDB687909E9D67.title: "拓展你的工厂"
 	quest.55FE0DD13A97A810.quest_desc: ["&lMutating Salt&r causes Crystal Shards to mutate when turned into Crystal Clusters changing their color."]
 	quest.565614259DD6671B.quest_desc: [
-		"The &lDistillery&r is one of the main machines used for the processing of &lBlack Materia&r."
+		"&l蒸馏室&r也是用于生产&l黑色原质&r的重要机器的其中之一。"
 		""
-		"&lNote:&r It will need one &lChemically Inert Casing&r above it for each output in the recipe it is currently performing."
+		"&l小贴士：&r需要在其上方&l垂直的&r放置当前执行配方的输出物等量的&l化学惰性外壳&r。"
 	]
 	quest.59D0E6C82403EDA1.quest_desc: ["Broken reactor components can be recycled for some scrap and their harder to automate components."]
 	quest.59D0E6C82403EDA1.title: "Component Recycling"
@@ -273,10 +273,10 @@
 		"使用两个&l线缆&r和一个&l板&r制作。"
 	]
 	quest.5DD96C53235DF37E.quest_desc: [
-		"Once you have automated this chapter's three types of materia you can move on to the next chapter."
-		"It's going to be a fun one."
+		"当你已经完成本章所需的三种原质的自动化后，你就可以进入下一章了。"
+		"绝对会是最棒的一章"
 	]
-	quest.5DD96C53235DF37E.title: "I Told You It Wasn't Oil"
+	quest.5DD96C53235DF37E.title: "我告诉过你这就不是油"
 	quest.5F707E16B03D0F02.quest_desc: [
 		"Now with your &lFission Reactor&r and reactor components you can begin creatin &lGreen&r and &lLime Materia&r."
 		""
@@ -306,8 +306,8 @@
 		"此外，建议在此处也将&l橙色原质&r自动化。"
 	]
 	quest.62E1F2BA89E07546.title: "化学基本"
-	quest.639C3993D400167E.quest_desc: ["&lFuel Gas&r is the simplest of the three fluids to process, as all it takes is a distilling the &lFuel Gas&r and mixing the results with materials from your &lHeavy Sludge&r line."]
-	quest.639C3993D400167E.title: "Fuel Gas Processing"
+	quest.639C3993D400167E.quest_desc: ["&l燃气&r是这三种流体中处理流程最简单的一种，只需将&l燃气&r进行蒸馏，再将蒸馏产物与&l重液污泥&r生产线中的材料搅拌即可。"]
+	quest.639C3993D400167E.title: "燃气处理"
 	quest.658947C9DFEC0ADA.quest_desc: ["&l熔融炉&l和&l流体成型室&l能够改变原质的物质状态。"]
 	quest.658947C9DFEC0ADA.title: "操纵物质"
 	quest.65CEA274944E314A.quest_desc: [
@@ -321,7 +321,7 @@
 	quest.66CFEB21DDED0B33.quest_desc: ["&lRed Crystal Clusters&r can be created by crystallizing &lRedstone Dust&r or &lRed Crystal Shards&r with salt."]
 	quest.68A6D46D941C98D9.quest_desc: ["&l搅拌机&r和&l离心机&r是处理化学品最基本的方法。"]
 	quest.68A6D46D941C98D9.title: "混合与分离"
-	quest.68D67B77A76FC144.quest_desc: ["&lComposite Polymer Bars&r will be heavily used in various machine and component recipes."]
+	quest.68D67B77A76FC144.quest_desc: ["&l复合聚合物条&r将会大量用在各种机器和组件配方里。"]
 	quest.6AFE3E3B8B3CE6D2.quest_desc: [
 		"In order to build a &lFission Reactor&r you will need a way to house it."
 		"This requires &lRadiation Proof Casings&r."
@@ -329,11 +329,11 @@
 		"When used in recipes &lCyan Materia&r will sometimes leave behind &lCyan Scrap&r which can be reprocessed for &lCyan Materia&r."
 	]
 	quest.6AFE3E3B8B3CE6D2.title: "Radiation Proof Casing"
-	quest.6B16A025FC90519B.quest_desc: ["&lYellow Polymer Bars&r are useful for the construction of &lCurvy Item Pipes&r as well as advanced machines and components."]
+	quest.6B16A025FC90519B.quest_desc: ["&l黄色聚合物条&r既可用于制造&l弯曲物品管道（Curvy Pipes）&r，也可用于制造高级机器和组件。"]
 	quest.6C6E687A105AA010.quest_desc: [
-		"The &lChemical Reactor&r is a machine that will see a good amount of use from here on out due to its wide applications in automation."
+		"&l化学反应釜&r是一台会非常经常用到的机器。"
 		""
-		"&lNote:&r The &lChemical Reactor&r requires &lChemically Inert Casings&r directly above and bellow it in order to opperate."
+		"&l注意：&r&l化学反应器&r需要在其正上方和正下方紧邻的位置放置&l化学惰性外壳&r，才能正常运行。"
 	]
 	quest.6E34D1424AB37475.quest_desc: ["As it will be nearly impossible to finish this chapter in a single room (unless your name is Roidrole) unlike each of the previous chapters you will be provided with five &lLifelines&r each giving one additional key."]
 	quest.6E34D1424AB37475.title: "Lifelines"
@@ -386,7 +386,7 @@
 	quest.7C245A55E69FE2EC.title: "世界交互"
 	quest.7CA88CDB2BA74716.quest_desc: ["While &lPure Water&r is finite (or as finite as anything made from Materia can be) regular old &lWater&r can make an infinite source in world."]
 	quest.7DCB3A34EE08750B.quest_desc: ["&l淡灰色原质&r是一种十分稳定的材料，可加工成有用的塑料。"]
-	quest.7EB235939DBB3FC8.quest_desc: ["&lCurvy Energy Pipes&r are practically required to power certain &lChemical Reactor&r recipes."]
+	quest.7EB235939DBB3FC8.quest_desc: ["某些&l化学反应釜&r的配方需要&l弯曲能量管道（Curvy Pipes）&r来运输足够的能量。"]
 	quest.7FD1E26751147B23.quest_desc: ["&lPerfect Casings&r are the best form of casing avaliable."]
 	task.04A5A0B4C1484C5A.title: "任意原质砖块"
 	task.05E8E06E334B3CC8.title: "任意原质灯"
@@ -396,7 +396,7 @@
 	task.1928C264FFD9FE90.title: "任意原质窗"
 	task.3858291BE2FB8807.title: "任意原质木板"
 	task.3F9C150184B4173A.title: "任意原质混凝土"
-	task.4028D630BA617391.title: "Atomic Reconstruct a Materia Deposit"
+	task.4028D630BA617391.title: "原子重构一个原质矿床"
 	task.4540B8B4793568E9.title: "任意流体抽屉"
 	task.456C18BD055D8F0A.title: "任意物品抽屉"
 	task.46A804E80C9EAC9D.title: "任意镶框流体抽屉"
