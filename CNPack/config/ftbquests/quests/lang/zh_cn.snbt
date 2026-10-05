@@ -1,18 +1,18 @@
 {
-	chapter.04811F658EDCCC12.title: "Chapter 6 - Magnum Opus"
+	chapter.04811F658EDCCC12.title: "第六章 - 至高作品"
 	chapter.0BD1CDFE30FE7DD3.title: "矩阵帝国"
-	chapter.27B038826F5E6D4C.title: "Chapter 4 - Equivalent Exchange"
+	chapter.27B038826F5E6D4C.title: "第四章 - 等价与交换"
 	chapter.2964DD4BA53E4F30.title: "3 - 实用"
 	chapter.31B563EB5FE1353E.title: "1 - 物流"
 	chapter.3859FF557BD10E88.title: "2 - 装饰"
-	chapter.5E8F7073B15616DD.title: "Chapter 5 - Staggering Reactors"
+	chapter.5E8F7073B15616DD.title: "第五章 - 反应堆错综复杂"
 	chapter.668DDF4B2B5451C8.title: "第三章 - 总之不是油"
 	chapter.70093605703D6CCD.title: "第一章 - 基础中的基础"
 	chapter.783928804E40322A.title: "第二章 - 流体动力"
 	chapter_group.18F50C423931A3D8.title: "流程"
 	chapter_group.6E3049D11D7C176F.title: "信息"
 	file.0000000000000001.title: "Matrix of Materia"
-	quest.00C810110A80E336.quest_desc: ["A type of Crystal Shard. It is used for making &lMagenta Materia&r."]
+	quest.00C810110A80E336.quest_desc: ["一种水晶碎片，用于合成&l品红色原质&r。"]
 	quest.018B5C01A9EF402F.quest_desc: ["&l晶化油&r可以通过将&l晶化油菜种子&r丢进&l精制菜籽油&r里来制作。"]
 	quest.018B5C01A9EF402F.title: "晶化油"
 	quest.01EEA8827D1501B6.quest_desc: [
@@ -26,8 +26,8 @@
 		"红石可以通过压碎&l红色原质&r来制作。"
 		"现在有最基础的组件了。"
 	]
-	quest.05E1D8327A656ED2.quest_desc: ["Fun Fact: This chapter was originally going to have the second major content mod of the pack, Theurgy."]
-	quest.05E1D8327A656ED2.title: "Lifeline 4"
+	quest.05E1D8327A656ED2.quest_desc: ["一个有趣的事实：本章原计划制作本包的第二大主要模组——Theurgy 的内容。"]
+	quest.05E1D8327A656ED2.title: "生命线 4"
 	quest.071C4A4B77385AC2.title: "原质灯"
 	quest.0864D4909E4FF02B.quest_desc: ["使用&l白色与灰色原质&r来制作。"]
 	quest.0C280E4860A4787B.quest_desc: [
@@ -55,7 +55,7 @@
 	quest.10CB85B48E507C0D.title: "基础管道"
 	quest.10D5A5C0BCB86502.quest_desc: ["既然有这么多的自动化工具可以使用，将&l原质&r的两种最基本类型（除了&l白色原质&r之外的）实现自动化应该不会太难。"]
 	quest.10D5A5C0BCB86502.title: "大量自动化"
-	quest.16DF770E9D1B6337.quest_desc: ["&lIntelligent Conduits&r can be used to transfer not only power but information efficiently."]
+	quest.16DF770E9D1B6337.quest_desc: ["&l智能导管&r能高效的传输能量与数据。"]
 	quest.16FB4ACC34CE3937.quest_desc: [
 		"&l淡蓝色原质&r是一种与&l橙色原质&r具有类似性质的原质。"
 		""
@@ -64,8 +64,8 @@
 	quest.18A0679FB9AA1915.title: "精致存储控制器"
 	quest.18B9447CE25E4840.quest_desc: ["要想制造&l黑色原质&r，就需要一些更强的机器，意味着需要更好的组件。"]
 	quest.18B9447CE25E4840.title: "蓝色机械"
-	quest.1ACBFC7F088CE32C.quest_desc: ["&lCoolant&r is required for certain reactor components."]
-	quest.1ACBFC7F088CE32C.title: "Coolant"
+	quest.1ACBFC7F088CE32C.quest_desc: ["某些反应堆组件需要&l冷却剂&r。"]
+	quest.1ACBFC7F088CE32C.title: "冷却剂"
 	quest.1B6DD54613D1C579.quest_desc: [
 		"&l欢迎游玩 Matrix of Materia&r"
 		"一款 1.21.1 面向纯粹自动化挑战的自动化主题整合包。"
@@ -76,18 +76,18 @@
 		"任务书中的“信息”章节将向你展示各种可用的物流选项、装饰品和实用道具。"
 	]
 	quest.1B6DD54613D1C579.title: "开始干活"
-	quest.1BBA8687A01F5B26.quest_desc: ["While the main Materia production of Chapter 1 remains completely unchanged throughout the pack, it will definitely be worth scaling up your Materia crushing setups."]
-	quest.1BBA8687A01F5B26.title: "Chapter 1 Optimization"
-	quest.1CF37EFF2BCF0CAB.quest_desc: ["The Perfect variants of the &lCentrifuge&r and &lMixer&r will be useful for optimizing production lines."]
-	quest.1CF37EFF2BCF0CAB.title: "Perfected Mixing and Seperation"
-	quest.1DAB71F17AE7F056.quest_desc: ["The &lPerfect Greenhouse&r may be one of the less useful Perfect Machines but it really helps with large scale canola production."]
-	quest.1DADA3A8146A3BD7.quest_desc: ["A type of Shard Crystal that can be automated. This one is green."]
+	quest.1BBA8687A01F5B26.quest_desc: ["虽然第一章的主要（黑色与红色）原质产量完全没有变化，但升级原质压碎线绝对是很值得的。"]
+	quest.1BBA8687A01F5B26.title: "优化第一章"
+	quest.1CF37EFF2BCF0CAB.quest_desc: ["&l离心机&r和&l搅拌机&r的完美形态将有助于优化产线。"]
+	quest.1CF37EFF2BCF0CAB.title: "完美的混合与分离"
+	quest.1DAB71F17AE7F056.quest_desc: ["&l完美温室&r或许是完美机器系列中实用性较低的一款，但它确实对大规模油菜生产大有帮助。"]
+	quest.1DADA3A8146A3BD7.quest_desc: ["一种可以自动化的绿色水晶碎片。"]
 	quest.1E22C27CC397ECA1.quest_desc: [
-		"The &lFission Reactor&r is the most complicated machine yet."
-		"It requires two types of components to operate, &lHeat Exchangers&r, and &lReactor Cores&r."
-		"These components have durability and must be replaced in order to maintain reactor functioning."
+		"&l裂变反应堆&r是目前最复杂的机器。"
+		"它需要两种类型的组件，分别是&l热交换器&r和&l反应堆核心&r。"
+		"这些组件都有耐久度，必须进行替换才能保证持续使用。"
 		""
-		"The &lFission Reactor&r requires 20 &lRadiation Proof Casings&r anywhere in the 3x3x3 cube around it in order to work."
+		"&l裂变反应堆&r需要在其周围 3x3x3 放置 20 个&l耐辐射外壳&r才能工作。"
 	]
 	quest.1EB7939C31D9D61F.quest_desc: ["&l原质发电机&r可以将&l白色原质&r转化成能量。"]
 	quest.1F03A63CA9BCFD94.quest_desc: ["&l蓝色聚合物条&r与&l黄色聚合物条&r相似，但用途与&l橙色原质&类似。"]
@@ -111,25 +111,25 @@
 	]
 	quest.2A026945869DD9D0.title: "硫化浆液处理"
 	quest.2B0C83C83D4F2ACB.quest_desc: [
-		"&lAntimateria&r is required for all &lFusion Reactor&r recipes."
+		"所有的&l聚变反应堆&r配方都需要&l反原质&r。"
 		""
-		"It can be created through a process that combines all of your infinitely renewable base materials (&lWhite Materia&r, &lBlack Materia&r, &lCanola&r, and &lWater&r)."
+		"它可以通过将所有无限可再生的基础材料（&l白色原质&r、&l黑色原质&r、&l油菜&r和&l水&r）结合起来的过程来制造。"
 	]
-	quest.2B0C83C83D4F2ACB.title: "Antimateria"
+	quest.2B0C83C83D4F2ACB.title: "反原质"
 	quest.2B25338B87A36F30.title: "原质窗"
 	quest.2BF1AF0F9CA931C1.quest_desc: [
 		"&l黄绿色原质&r具有强放射性。"
 		""
 		"正因其杂质较少，可以用于制造高级材料。"
 	]
-	quest.2BFAF8A0EC1DE905.quest_desc: ["You should have a decent stockpile of these if you aren't spamming &lChemical Reactors&r and framed blocks."]
-	quest.2BFAF8A0EC1DE905.title: "Lifeline 2"
-	quest.2C2C2555EB5DCDA6.quest_desc: ["Perfect Machines allow acces to creating &lRed&r, &lBlue&r, and &lGreen Crystal Shards&r through &lCrystal Slurry&r rather than the &lCrystallizer&r."]
-	quest.2C2C2555EB5DCDA6.title: "Chapter 4 Optimization"
+	quest.2BFAF8A0EC1DE905.quest_desc: ["请保证你有一大堆的&l化学反应釜&r和镶框方块。"]
+	quest.2BFAF8A0EC1DE905.title: "生命线 2"
+	quest.2C2C2555EB5DCDA6.quest_desc: ["完美机器允许通过&l水晶浆液&r而非&l晶化器&r来制造&l红色&r、&l蓝色&r和&l绿色水晶碎片&r。"]
+	quest.2C2C2555EB5DCDA6.title: "优化第四章"
 	quest.2D06FC7782CF333F.quest_desc: ["借助&l蓝色与棕色原质&r，你可以进入到下一个流程阶段。"]
 	quest.2D06FC7782CF333F.title: "玩转流体"
 	quest.2DC40690A3FB4686.title: "原质木板"
-	quest.2EA1D47FE7608486.quest_desc: ["A type of Crystal Shard. It is used for making &lPink Materia&r."]
+	quest.2EA1D47FE7608486.quest_desc: ["一种水晶碎片，用于合成&l粉红色原质&r。"]
 	quest.302AB9D81CC5EF4B.quest_desc: ["使用&l白色与红色原质&r来制作。"]
 	quest.303C5E7B09936986.quest_desc: [
 		"&l黑色原质&r是一种非常独特的原质形态。"
@@ -154,71 +154,71 @@
 		"这应该能够满足本章还有下一章的电能需求了。"
 	]
 	quest.313EC78D2E746F94.quest_desc: [
-		"&lPurple Materia&r is the next form of Materia you will obtain."
+		"&l紫色原质&r是下一种可以获得的原质。"
 		""
-		"It can be created by chemically reacting some Crystal Shards with &lLiquid White Materia&r."
+		"可以通过化学反应一些水晶碎片和&l液态白色原质&r来合成。"
 	]
-	quest.316DCF2B1617ECE7.quest_desc: ["Chapter 1's automation should be producing an extreme excess of these."]
-	quest.316DCF2B1617ECE7.title: "Lifeline 1"
-	quest.3293015EC935D39D.quest_desc: ["&lPerfect Plates&r are the ultimate version of plates. They act both like &lChemically Inert Plates&r and &lRadiation Proof Plates&r"]
-	quest.33BFA1C020326F69.quest_desc: ["Once you have automated Crystal Shards automating these two types of Materia should be trivial."]
-	quest.33BFA1C020326F69.title: "Alchemical Prowess"
-	quest.36C4A8910BF25AC4.quest_desc: ["The &lPerfect Isotope&r is the basis of the final tier of components, Perfect Components."]
+	quest.316DCF2B1617ECE7.quest_desc: ["第一章中的自动化流程中应该会生产。"]
+	quest.316DCF2B1617ECE7.title: "生命线 1"
+	quest.3293015EC935D39D.quest_desc: ["&l完美板&r是板的终极形态，它同时拥有&l化学惰性板&r与&l耐辐射板&r的特性。"]
+	quest.33BFA1C020326F69.quest_desc: ["一旦实现了水晶碎片自动化，那两种原质的自动化也会非常简单。"]
+	quest.33BFA1C020326F69.title: "炼金造诣"
+	quest.36C4A8910BF25AC4.quest_desc: ["&l完美同位素&r是终极组件——完美组件的基础。"]
 	quest.36CD51CB4CEDE44A.quest_desc: ["&l灰色原质&r多用于制造机械。"]
-	quest.3986721B6A1B96ED.quest_desc: ["This chapter offers some alternative ways to do some of Chapter 3's processing."]
-	quest.3986721B6A1B96ED.title: "Better Totally Not Oil Processing"
+	quest.3986721B6A1B96ED.quest_desc: ["本章提供了一些替代方法，用于实现第三章中提到的部分处理线。"]
+	quest.3986721B6A1B96ED.title: "这™的根本就不是油的处理线"
 	quest.3A5ABB9202D1BD35.title: "流体抽屉"
 	quest.3DAF32129769A4FC.quest_desc: [
-		"These circuit are capable of processing large amounts of data efficiently."
+		"这些电路能高效的处理大量数据。"
 		""
-		"NOTE: It's ok not to automatically produce these however it is recommended as they will be used in a large number of future machine recipes."
+		"注意：虽然不自动化这些东西也没问题，但建议还是做一下，因为会在之后的许多机器的配方中用到。"
 	]
 	quest.3E391D09CF7BA860.quest_desc: [
-		"After all this time, all the automation you have finally obtained it, &lRainbow Materia&r."
+		"经过这么长时间，你终于获得了所有自动化产线，以及——&l彩虹原质&r。"
 		""
-		"Thank you for playing &lMatrix of Materia&r. This pack has been a lot of fun to work on for me and I hope it was a lot of fun to play for you as well."
+		"感谢您游玩&l《Matrix of Materia》&r！制作这个包对我来说真的非常的有趣，也希望你在游玩时能乐在其中！"
 	]
-	quest.3E391D09CF7BA860.title: "The Magnum Opus"
+	quest.3E391D09CF7BA860.title: "至高作品"
 	quest.400E2AA55648508D.quest_desc: [
-		"&lCyan Materia&r is a highly dense and radiation resistant form of Materia."
+		"&l青色原质&r具有高密度和强耐辐射性。"
 		""
 		"It can be created by exploding &lWhite Materia&r."
 	]
-	quest.400E2AA55648508D.title: "Cyan Materia"
-	quest.405A4BAE47226EA8.quest_desc: ["The main optimizations for Chapter 2 are not only the fact that &lCrystallized Canola Oil&r can be created with the &lChemical Reactor&r but &lWater&r can now be centrifuged into &lHydrogen&r and &lOxygen&r."]
-	quest.405A4BAE47226EA8.title: "Chapter 2 Optimization"
+	quest.400E2AA55648508D.title: "青色原质"
+	quest.405A4BAE47226EA8.quest_desc: ["第二章的主要优化不仅在于可以使用&l化学反应釜&r制造&l晶化菜籽油&r，还在于现在可以通过离心将&l水&r直接电离成&l氢&r和&l氧&r（译者：这确实是离心机而不是电解机）。"]
+	quest.405A4BAE47226EA8.title: "优化第二章"
 	quest.407836134DAFB281.quest_desc: [
-		"A faster &lMateria Driller&r that can produce both solid and liquid Materia."
+		"一款更快的&l原质钻机&r，可以产出固态或液态原质。"
 		""
-		"The pipes used in the recipes are NOT consumed."
+		"配方中的管道并不会被消耗。"
 	]
 	quest.40C7BC5F47AE64E6.quest_desc: [
 		"&l白色原质&r是大多数原质产线的基本材料。"
 		""
 		"属性可根据各种流程随心所欲地进行更改的一块空白画布。"
 	]
-	quest.43C29937A40AD71A.quest_desc: ["The primary optimization avaliable for Chapter 5 is &lFormulated Fuel&r. It allows for faster &lGreen&r and &lLime Materia&r production if set up right."]
-	quest.43C29937A40AD71A.title: "Chapter 5 Optimization"
+	quest.43C29937A40AD71A.quest_desc: ["第五章可用的主要优化选项是&l配制燃料&r。如果设置得当，它能加快&l绿色&r和&l黄绿色原质&r的生产速度。"]
+	quest.43C29937A40AD71A.title: "优化第五章"
 	quest.452749D5D12656C0.quest_desc: [
 		"&l黑色原质&r和白色原质具有相对性质。"
 		""
 		"黑色原质并非一种可以通过各种流程改变其属性的空白画布，而是由各种零碎成分组成而成的混合物，这些成分可以通过化学工艺提炼出来。"
 	]
 	quest.47B405EAA62A400A.quest_desc: [
-		"The &lMelter&r and &lReformer&r are machines used in many lines."
-		"The increased throughput of the Perfect variants reduces the number of bottlenecks these machines create."
+		"&l熔融炉&r和&l流体成型室&r被用在许多产线中。"
+		"完美机器提高了吞吐速率，现在产线瓶颈变得更少了。"
 	]
-	quest.47B405EAA62A400A.title: "Perfected Matter Manipulation"
+	quest.47B405EAA62A400A.title: "完美物质操纵"
 	quest.48070E14B4BFED52.quest_desc: [
 		"&l青色原质&r具有强耐辐射性。"
 		""
 		"用于反应堆的建造及其运行所需的组件。"
 	]
 	quest.48358E6736BDE237.quest_desc: ["&l棕色原质&r主要用于让你的工厂看起来更美观。"]
-	quest.48AC42FA7F653192.quest_desc: ["A improved variant of the Precision Manufactory for when you need more processing power."]
-	quest.4A0A80CC5265BA4F.quest_desc: ["The &lPrecision Manufactory&r is an improved version of the &lManufactory&r."]
-	quest.4AC7452BE64C462F.quest_desc: ["You may have to disable your polymer production for this."]
-	quest.4AC7452BE64C462F.title: "Lifeline 3"
+	quest.48AC42FA7F653192.quest_desc: ["&l高精加工厂&r的升级版本，适用于需要更强处理能力的时候。"]
+	quest.4A0A80CC5265BA4F.quest_desc: ["&l高精加工厂&r是&l加工厂&r的升级版。"]
+	quest.4AC7452BE64C462F.quest_desc: ["为此，你可能需要先停止聚合物产线。"]
+	quest.4AC7452BE64C462F.title: "生命线 3"
 	quest.4B972891759DD16A.quest_desc: [
 		"一旦种植了&l油菜&r，你就会想把它处理掉的。"
 		"这可以通过一些简单的机器来实现，例如&l油菜压榨机&r和&l发酵桶&r。"
@@ -229,9 +229,9 @@
 		"因其在炼金加工有良好抗性，所以是保护机械部件的理想材料，但通过适当的工艺，它也可以被转化为其他原质。"
 	]
 	quest.4F138B479A1B2553.quest_desc: [
-		"The &lCrucible&r is capable of performing some amount of alchemical processing including the automation of the &lMutating Salt&r."
+		"&l坩埚&r能处理一些炼金配方，包括自动化&l异变盐&r。"
 		""
-		"Additionally the &lCrucible&r can create another type of salt, &lReturning Salt&r. Which can return crystals to a previous or similar form."
+		"另外，&l坩埚&r也能用于制作另外一种盐，即&l复原盐&r。可以用于转换水晶的形态。"
 	]
 	quest.4F1B44ECE26FADCE.quest_desc: ["&l镐尖斧&r和&l扳手&r是本包中非常非常有用的工具。"]
 	quest.4F1B44ECE26FADCE.title: "工作用的家伙事"
@@ -241,7 +241,7 @@
 		"虽然失去了对炼金加工的抗性，但它更适合用于高级组件中。"
 	]
 	quest.5115571D05597E84.title: "镶框流体桶"
-	quest.54526E4ADD5A456D.quest_desc: ["Try mutating &lRed Crystal Shards&r."]
+	quest.54526E4ADD5A456D.quest_desc: ["尝试异变&l红色水晶碎片&r。"]
 	quest.54CDB687909E9D67.quest_desc: [
 		"一旦你将三种最基本的&l原质&r完全自动化，就该将目光投向更广阔的领域了。"
 		""
@@ -252,21 +252,21 @@
 		"最新消息：在2026年5月15日，玩家 roidrole 成功完成了“单房间挑战”！"
 	]
 	quest.54CDB687909E9D67.title: "拓展你的工厂"
-	quest.55FE0DD13A97A810.quest_desc: ["&lMutating Salt&r causes Crystal Shards to mutate when turned into Crystal Clusters changing their color."]
+	quest.55FE0DD13A97A810.quest_desc: ["&l异变盐&r会使水晶碎片变为水晶簇时出现颜色异变。"]
 	quest.565614259DD6671B.quest_desc: [
 		"&l蒸馏室&r也是用于生产&l黑色原质&r的重要机器的其中之一。"
 		""
 		"&l小贴士：&r需要在其上方&l垂直的&r放置当前执行配方的输出物等量的&l化学惰性外壳&r。"
 	]
-	quest.59D0E6C82403EDA1.quest_desc: ["Broken reactor components can be recycled for some scrap and their harder to automate components."]
-	quest.59D0E6C82403EDA1.title: "Component Recycling"
+	quest.59D0E6C82403EDA1.quest_desc: ["损坏的反应堆组件可以被回收，以获取部分废料，其中较难实现自动化的组件除外。"]
+	quest.59D0E6C82403EDA1.title: "组件回收"
 	quest.59DC237F396768E4.quest_desc: [
 		"&l绿色原质&r具有放射性。"
 		""
 		"它与&l黄绿色原质&r具有一些相似的属性，但其结构更加不纯，因此在生产中有不同的用途。"
 	]
-	quest.5B5D3A140BC15C0C.quest_desc: ["Your Perfect &lIsotope Production&r may make your supply of these rather low. "]
-	quest.5B5D3A140BC15C0C.title: "Lifeline 5"
+	quest.5B5D3A140BC15C0C.quest_desc: ["完美&l同位素产线&l可能会导致供应量较低。"]
+	quest.5B5D3A140BC15C0C.title: "生命线 5"
 	quest.5D5BD177C14633A0.quest_desc: ["&l红色原质&r具有良好的导电性能。"]
 	quest.5D79FA1B17BD4865.quest_desc: [
 		"&l电路&r是机器基本部件中最重要的。"
@@ -278,27 +278,27 @@
 	]
 	quest.5DD96C53235DF37E.title: "我告诉过你这就不是油"
 	quest.5F707E16B03D0F02.quest_desc: [
-		"Now with your &lFission Reactor&r and reactor components you can begin creatin &lGreen&r and &lLime Materia&r."
+		"现在，借助&l裂变反应堆&r和反应堆组件，你可以开始制造&l绿色&r和&l黄绿色原质&r了。"
 		""
-		"As the EMI section for the &lFission Reactor&r is INCREDIBLY cluttered so here are the various recipes written out:"
+		"由于&l裂变反应堆&r的 EMI 简直乱得一团糟，因此在此将各种配方整理如下："
 		""
-		"Liquid Cyan + Liquid Purple = Liquid Green \\& Liquid Black"
+		"液态青色 + 液态紫色 = 液态绿色 \\& 液态黑色"
 		""
-		"Liquid Black + Liquid Orange = Liquid Green \\& Liquid Cyan"
+		"液态黑色 + 液态橙色 = 液态绿色 \\& 液态青色"
 		""
-		"Liquid Purple + Liquid Orange = Liquid Green \\& Liquid Lime"
+		"液态紫色 + 液态橙色 = 液态绿色 \\& 液态黄绿色"
 		""
-		"Liquid Green + Residue = Liquid Lime \\& Unrefined Polymer"
+		"液态绿色 + 残渣 = 液态黄绿色 \\& 未精炼的聚合物"
 		""
-		"Liquid Green + Blue Materic Sludge = Liquid Lime \\& Liquid Blue"
+		"液态绿色 + 蓝色粗质污泥 = 液态黄绿色 \\& 液态蓝色"
 		""
-		"Liquid Black + Crude = Sulfuric Slurry \\& Residue"
+		"液态黑色 + 粗液 = 硫化浆液 \\& 残渣"
 		""
-		"Liquid Green + Liquid Lime = Perfect Slurry \\& Liquid White"
+		"液态绿色 + 液态黄绿色 = 完美浆液 \\& 液态白色"
 	]
-	quest.5F707E16B03D0F02.title: "Nuclear Science"
+	quest.5F707E16B03D0F02.title: "核科学"
 	quest.62627471041708C9.quest_desc: ["&l橙色原质&r多用于流体运输。"]
-	quest.62CC08DC76B16AD5.quest_desc: ["&lPerfect Wires&r are capable of sending both energy and information without any loss."]
+	quest.62CC08DC76B16AD5.quest_desc: ["&l完美线缆&r能够毫无损耗地传输能量和信息。"]
 	quest.62E1F2BA89E07546.quest_desc: [
 		"有了这些新机器，你应该已经拥有了自动化生产&l蓝色原质&l（以及&l棕色原质&l）所需的所有东西。"
 		""
@@ -311,50 +311,50 @@
 	quest.658947C9DFEC0ADA.quest_desc: ["&l熔融炉&l和&l流体成型室&l能够改变原质的物质状态。"]
 	quest.658947C9DFEC0ADA.title: "操纵物质"
 	quest.65CEA274944E314A.quest_desc: [
-		"The &lFusion Reactor&r is the only machine capable of creating &lRainbow Materia&r."
+		"&l聚变反应堆&r是唯一一台能制造&l彩虹原质&r的机器。"
 		""
-		"It requires a similar structure to the &lFission Reactor&r except it uses &lPerfect Casings&r."
+		"它的结构与&l裂变反应堆&r类似，但使用&l完美外壳&r。"
 	]
 	quest.65D4E9D2B510DFA2.title: "物品抽屉"
-	quest.669007C792637EC8.quest_desc: ["A type of Shard Crystal that can be automated. This one is light blue."]
-	quest.66CC9C8237A82FC0.quest_desc: ["The &lPerfect Circuit&r is the most advanced type of circuit capable of processing vast amounts of information at high speeds."]
-	quest.66CFEB21DDED0B33.quest_desc: ["&lRed Crystal Clusters&r can be created by crystallizing &lRedstone Dust&r or &lRed Crystal Shards&r with salt."]
+	quest.669007C792637EC8.quest_desc: ["一种可以自动化的淡蓝色水晶碎片。"]
+	quest.66CC9C8237A82FC0.quest_desc: ["&l完美电路&r是最先进的电路，能够高速处理海量信息。"]
+	quest.66CFEB21DDED0B33.quest_desc: ["&l红色水晶簇&r可以通过将&l红石粉&r或&l红色水晶碎片&r和盐进行晶化来获得。"]
 	quest.68A6D46D941C98D9.quest_desc: ["&l搅拌机&r和&l离心机&r是处理化学品最基本的方法。"]
 	quest.68A6D46D941C98D9.title: "混合与分离"
 	quest.68D67B77A76FC144.quest_desc: ["&l复合聚合物条&r将会大量用在各种机器和组件配方里。"]
 	quest.6AFE3E3B8B3CE6D2.quest_desc: [
-		"In order to build a &lFission Reactor&r you will need a way to house it."
-		"This requires &lRadiation Proof Casings&r."
+		"要想建造&l裂变反应堆&r，就得找个地方做这玩意。"
+		"需要&l耐辐射外壳&r。"
 		""
-		"When used in recipes &lCyan Materia&r will sometimes leave behind &lCyan Scrap&r which can be reprocessed for &lCyan Materia&r."
+		"在配方中使用&l青色原质&r时，有时候会留下一些&l青色废料&r，可以再次加工成&l青色原质&r。"
 	]
-	quest.6AFE3E3B8B3CE6D2.title: "Radiation Proof Casing"
+	quest.6AFE3E3B8B3CE6D2.title: "耐辐射外壳"
 	quest.6B16A025FC90519B.quest_desc: ["&l黄色聚合物条&r既可用于制造&l弯曲物品管道（Curvy Pipes）&r，也可用于制造高级机器和组件。"]
 	quest.6C6E687A105AA010.quest_desc: [
 		"&l化学反应釜&r是一台会非常经常用到的机器。"
 		""
 		"&l注意：&r&l化学反应器&r需要在其正上方和正下方紧邻的位置放置&l化学惰性外壳&r，才能正常运行。"
 	]
-	quest.6E34D1424AB37475.quest_desc: ["As it will be nearly impossible to finish this chapter in a single room (unless your name is Roidrole) unlike each of the previous chapters you will be provided with five &lLifelines&r each giving one additional key."]
-	quest.6E34D1424AB37475.title: "Lifelines"
+	quest.6E34D1424AB37475.quest_desc: ["由于几乎不可能在单个房间内通关本章（除非你叫 Roidrole，第一位通关“单房间”挑战的玩家），因此与之前的每一章不同，你将获得五条&l生命线&r，每一条都能额外提供一把房间钥匙。"]
+	quest.6E34D1424AB37475.title: "生命线"
 	quest.6EFAE9B21D5F7659.quest_desc: [
 		"&l黄色原质&r是用于制造高级物品管道的良好材料。"
 		""
 		"其柔韧性和耐磨性也使其在生产中具有多种用途。"
 	]
-	quest.705FDEEEFF15D4EF.quest_desc: ["Chapter 3 doesn't have too many specific automations but access to Curvy Pipes as well as a few new recipes here and there allow for some cleaner lines."]
-	quest.705FDEEEFF15D4EF.title: "Chapter 3 Optimization"
-	quest.70C1318EB406E082.quest_desc: ["Automating &lGreen&r and &lLime Materia&r shouldn't be too difficult considering all you have gone through to get to this point."]
-	quest.70C1318EB406E082.title: "It's Not Rocket Science"
+	quest.705FDEEEFF15D4EF.quest_desc: ["第三章中具体的自动化并不多，但借助 &lCurvy Pipes&r 以及零星出现的一些新配方，可以实现更流畅的产线。"]
+	quest.705FDEEEFF15D4EF.title: "优化第三章"
+	quest.70C1318EB406E082.quest_desc: ["考虑到你为了走到今天这所经历的一切，实现&l绿色&r和&l黄绿色原质&r的自动化对你来说应该不算太难。"]
+	quest.70C1318EB406E082.title: "并不是火箭科学"
 	quest.71B7A0836C61CBF0.title: "原质混凝土"
 	quest.726F7D55639148A8.quest_desc: [
-		"The &lCrystallizer&r is an interesting machine."
+		"&l晶化器&r是一台很有趣的机器。"
 		""
-		"Requires air directly above it to function."
+		"其上方必须为空气。"
 		""
-		"It can take a Crystal Shard (or redstone dust as it has a similar structure to the &lRed Crystal Shard&r) and some salt and grow a Crystal Cluster."
+		"它可以用水晶碎片（或红石粉，因为其结构与&l红色水晶碎片&r相似）和一些盐，培育出一个水晶簇。"
 		""
-		"Note that the recipe outputs are not shown in EMI and some have multiple different outputs so it might be worth using the Book and Quill that this quest gives you in order to keep track of the recipe outputs."
+		"请注意，配方输出在 EMI 中并未显示，且部分配方有多种不同的输出，因此不妨使用该任务奖励的书与笔来记录配方输出。"
 	]
 	quest.72E2BB9F26BFBD8D.quest_desc: [
 		"&l品红色原质&r是&l紫色原质&r的衍生物。"
@@ -363,36 +363,36 @@
 	]
 	quest.74EB7A3313EB1606.quest_desc: ["将&l基础原质钻机&r放置在&l原质矿床&r上并通电后，便能自动产出&l白色原质&r，很方便吧！"]
 	quest.758DF9ED26770083.quest_desc: [
-		"Perfect Machines are the final tier of Machines."
+		"完美机器是最终极的机器。"
 		""
-		"All Perfect Machines except the &lFusion Reactor&r can run the recipes of their normal variants and can run two at a time."
+		"除&l聚变反应堆&r外，所有完美机器均可运行其普通版本的配方，且每次可同时运行两个配方（2 并行）。"
 	]
-	quest.758DF9ED26770083.title: "Perfect Machines"
+	quest.758DF9ED26770083.title: "完美机器"
 	quest.75B815E9319784C3.quest_desc: [
 		"&l彩虹原质&r是原质的终极形态。"
 		""
 		"它融合了此前所有原质的属性，并融合形成了终极的全能原质™。"
 	]
-	quest.798ADAC7F97C2FBE.quest_desc: ["The &lPhantom Resonator&r is a useful component that can transfer signals over a distance."]
+	quest.798ADAC7F97C2FBE.quest_desc: ["&l幻影共鸣器&r是一种可以远距离传输信号的有用的组件。"]
 	quest.79941ED9754E3C6A.title: "原质砖块"
 	quest.79CEAD9651434570.quest_desc: [
-		"The perfect variants of the Chapter 3 machines are incredibly useful especially for the additional recipes they unlock."
+		"第三章机器的完美版本极其实用，尤其是那些额外解锁的配方。"
 		""
-		"Note: The Perfect Distillery is optional for the &lAntimateria Quest&r."
+		"注意：完美蒸馏室在&l反原质任务&r中可选。"
 	]
-	quest.79CEAD9651434570.title: "Perfected Chemistry"
+	quest.79CEAD9651434570.title: "完美化学"
 	quest.7B08FD94B73358C4.quest_desc: ["&l原子再构机&r可以再构原子。（这到底是谁写的？）"]
 	quest.7C245A55E69FE2EC.quest_desc: ["这些设备可用于实现&l原质立方体&r合成方法的自动化。"]
 	quest.7C245A55E69FE2EC.title: "世界交互"
-	quest.7CA88CDB2BA74716.quest_desc: ["While &lPure Water&r is finite (or as finite as anything made from Materia can be) regular old &lWater&r can make an infinite source in world."]
+	quest.7CA88CDB2BA74716.quest_desc: ["虽然&l纯净水&r是有限的（或者说，它与任何由原质制造的东西一样都有限），但普通的&l水&r却能在世界中形成无限水源。"]
 	quest.7DCB3A34EE08750B.quest_desc: ["&l淡灰色原质&r是一种十分稳定的材料，可加工成有用的塑料。"]
 	quest.7EB235939DBB3FC8.quest_desc: ["某些&l化学反应釜&r的配方需要&l弯曲能量管道（Curvy Pipes）&r来运输足够的能量。"]
-	quest.7FD1E26751147B23.quest_desc: ["&lPerfect Casings&r are the best form of casing avaliable."]
+	quest.7FD1E26751147B23.quest_desc: ["&l完美外壳&r是可用的最强的外壳。"]
 	task.04A5A0B4C1484C5A.title: "任意原质砖块"
 	task.05E8E06E334B3CC8.title: "任意原质灯"
-	task.094BC331042B0222.title: "Any Heat Exchanger"
+	task.094BC331042B0222.title: "任意热交换器"
 	task.1281E70E90579E0C.title: "任意控制器"
-	task.18831E504D3F643B.title: "Any Reactor Core"
+	task.18831E504D3F643B.title: "任意反应堆核心"
 	task.1928C264FFD9FE90.title: "任意原质窗"
 	task.3858291BE2FB8807.title: "任意原质木板"
 	task.3F9C150184B4173A.title: "任意原质混凝土"

@@ -6,7 +6,7 @@
 	"item.custommachinery.chemical_reactor.tooltips": "需要 2 个化学惰性外壳，直接放置于在上方与下方。",
 	"block.custommachinery.creative_fe_box": "创造模式 FE 盒",
 	"block.custommachinery.crucible": "坩埚",
-	"block.custommachinery.crystallizer": "结晶器",
+	"block.custommachinery.crystallizer": "晶化器",
 	"block.custommachinery.distillery": "蒸馏室",
 	"item.custommachinery.distillery.tooltips": "顶部所需的化学惰性外壳数量必须等于或大于其正在执行的配方中的输出物数量。",
 	"block.custommachinery.fission_reactor": "裂变反应堆",
