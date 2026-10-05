@@ -55,7 +55,7 @@
 	quest.10CB85B48E507C0D.title: "基础管道"
 	quest.10D5A5C0BCB86502.quest_desc: ["既然有这么多的自动化工具可以使用，将&l原质&r的两种最基本类型（除了&l白色原质&r之外的）实现自动化应该不会太难。"]
 	quest.10D5A5C0BCB86502.title: "大量自动化"
-	quest.16DF770E9D1B6337.quest_desc: ["&l智能导管&r能高效的传输能量与数据。"]
+	quest.16DF770E9D1B6337.quest_desc: ["&l智能导管&r能高效的传输能量与信息。"]
 	quest.16FB4ACC34CE3937.quest_desc: [
 		"&l淡蓝色原质&r是一种与&l橙色原质&r具有类似性质的原质。"
 		""
@@ -89,7 +89,7 @@
 		""
 		"&l裂变反应堆&r需要在其周围 3x3x3 放置 20 个&l耐辐射外壳&r才能工作。"
 	]
-	quest.1EB7939C31D9D61F.quest_desc: ["&l原质发电机&r可以将&l白色原质&r转化成能量。"]
+	quest.1EB7939C31D9D61F.quest_desc: ["&l原质燃机&r可以将&l白色原质&r转化成能量。"]
 	quest.1F03A63CA9BCFD94.quest_desc: ["&l蓝色聚合物条&r与&l黄色聚合物条&r相似，但用途与&l橙色原质&类似。"]
 	quest.217A4A4C7F23E64C.quest_desc: ["有助于制造能够处理更复杂化学处理的机器。"]
 	quest.26B37CE45636BC64.quest_desc: [
@@ -149,7 +149,7 @@
 		"只能把两个输入物品变成一个输出物品。"
 	]
 	quest.313E68FFA16B245D.quest_desc: [
-		"&l流体发电机&r可以将&l燃气&r线的产物变成电能，很神奇吧！"
+		"&l液体燃机&r可以将&l燃气&r线的产物变成电能，很神奇吧！"
 		""
 		"这应该能够满足本章还有下一章的电能需求了。"
 	]
@@ -160,7 +160,7 @@
 	]
 	quest.316DCF2B1617ECE7.quest_desc: ["第一章中的自动化流程中应该会生产。"]
 	quest.316DCF2B1617ECE7.title: "生命线 1"
-	quest.3293015EC935D39D.quest_desc: ["&l完美板&r是板的终极形态，它同时拥有&l化学惰性板&r与&l耐辐射板&r的特性。"]
+	quest.3293015EC935D39D.quest_desc: ["&l完美板材&r是板材的终极形态，它同时拥有&l化学惰性板材&r与&l耐辐射板材&r的特性。"]
 	quest.33BFA1C020326F69.quest_desc: ["一旦实现了水晶碎片自动化，那两种原质的自动化也会非常简单。"]
 	quest.33BFA1C020326F69.title: "炼金造诣"
 	quest.36C4A8910BF25AC4.quest_desc: ["&l完美同位素&r是终极组件——完美组件的基础。"]
@@ -182,7 +182,7 @@
 	quest.400E2AA55648508D.quest_desc: [
 		"&l青色原质&r具有高密度和强耐辐射性。"
 		""
-		"It can be created by exploding &lWhite Materia&r."
+		"可以通过引爆&l白色原质&r来合成。"
 	]
 	quest.400E2AA55648508D.title: "青色原质"
 	quest.405A4BAE47226EA8.quest_desc: ["第二章的主要优化不仅在于可以使用&l化学反应釜&r制造&l晶化菜籽油&r，还在于现在可以通过离心将&l水&r直接电离成&l氢&r和&l氧&r（译者：这确实是离心机而不是电解机）。"]
@@ -205,7 +205,7 @@
 		"黑色原质并非一种可以通过各种流程改变其属性的空白画布，而是由各种零碎成分组成而成的混合物，这些成分可以通过化学工艺提炼出来。"
 	]
 	quest.47B405EAA62A400A.quest_desc: [
-		"&l熔融炉&r和&l流体成型室&r被用在许多产线中。"
+		"&l熔融炉&r和&l造型器&r被用在许多产线中。"
 		"完美机器提高了吞吐速率，现在产线瓶颈变得更少了。"
 	]
 	quest.47B405EAA62A400A.title: "完美物质操纵"
@@ -252,7 +252,7 @@
 		"最新消息：在2026年5月15日，玩家 roidrole 成功完成了“单房间挑战”！"
 	]
 	quest.54CDB687909E9D67.title: "拓展你的工厂"
-	quest.55FE0DD13A97A810.quest_desc: ["&l异变盐&r会使水晶碎片变为水晶簇时出现颜色异变。"]
+	quest.55FE0DD13A97A810.quest_desc: ["&l异变盐&r会使水晶碎片变为晶簇时出现颜色异变。"]
 	quest.565614259DD6671B.quest_desc: [
 		"&l蒸馏室&r也是用于生产&l黑色原质&r的重要机器的其中之一。"
 		""
@@ -270,7 +270,7 @@
 	quest.5D5BD177C14633A0.quest_desc: ["&l红色原质&r具有良好的导电性能。"]
 	quest.5D79FA1B17BD4865.quest_desc: [
 		"&l电路&r是机器基本部件中最重要的。"
-		"使用两个&l线缆&r和一个&l板&r制作。"
+		"使用两个&l线缆&r和一个&l板材&r制作。"
 	]
 	quest.5DD96C53235DF37E.quest_desc: [
 		"当你已经完成本章所需的三种原质的自动化后，你就可以进入下一章了。"
@@ -308,7 +308,7 @@
 	quest.62E1F2BA89E07546.title: "化学基本"
 	quest.639C3993D400167E.quest_desc: ["&l燃气&r是这三种流体中处理流程最简单的一种，只需将&l燃气&r进行蒸馏，再将蒸馏产物与&l重液污泥&r生产线中的材料搅拌即可。"]
 	quest.639C3993D400167E.title: "燃气处理"
-	quest.658947C9DFEC0ADA.quest_desc: ["&l熔融炉&l和&l流体成型室&l能够改变原质的物质状态。"]
+	quest.658947C9DFEC0ADA.quest_desc: ["&l熔融炉&l和&l造型器&l能够改变原质的物质状态。"]
 	quest.658947C9DFEC0ADA.title: "操纵物质"
 	quest.65CEA274944E314A.quest_desc: [
 		"&l聚变反应堆&r是唯一一台能制造&l彩虹原质&r的机器。"
@@ -318,7 +318,7 @@
 	quest.65D4E9D2B510DFA2.title: "物品抽屉"
 	quest.669007C792637EC8.quest_desc: ["一种可以自动化的淡蓝色水晶碎片。"]
 	quest.66CC9C8237A82FC0.quest_desc: ["&l完美电路&r是最先进的电路，能够高速处理海量信息。"]
-	quest.66CFEB21DDED0B33.quest_desc: ["&l红色水晶簇&r可以通过将&l红石粉&r或&l红色水晶碎片&r和盐进行晶化来获得。"]
+	quest.66CFEB21DDED0B33.quest_desc: ["&l红色晶簇&r可以通过将&l红石粉&r或&l红色水晶碎片&r和盐进行晶化来获得。"]
 	quest.68A6D46D941C98D9.quest_desc: ["&l搅拌机&r和&l离心机&r是处理化学品最基本的方法。"]
 	quest.68A6D46D941C98D9.title: "混合与分离"
 	quest.68D67B77A76FC144.quest_desc: ["&l复合聚合物条&r将会大量用在各种机器和组件配方里。"]
@@ -352,7 +352,7 @@
 		""
 		"其上方必须为空气。"
 		""
-		"它可以用水晶碎片（或红石粉，因为其结构与&l红色水晶碎片&r相似）和一些盐，培育出一个水晶簇。"
+		"它可以用水晶碎片（或红石粉，因为其结构与&l红色水晶碎片&r相似）和一些盐，培育出一个晶簇。"
 		""
 		"请注意，配方输出在 EMI 中并未显示，且部分配方有多种不同的输出，因此不妨使用该任务奖励的书与笔来记录配方输出。"
 	]
@@ -401,6 +401,6 @@
 	task.456C18BD055D8F0A.title: "任意物品抽屉"
 	task.46A804E80C9EAC9D.title: "任意镶框流体抽屉"
 	task.556132E0A1D63076.title: "任意镶框物品抽屉"
-	task.703EDF45BB8F4191.title: "任意 AA 世界交互设备"
+	task.703EDF45BB8F4191.title: "任意实用拓展世界交互设备"
 	task.757AF7E08DA8F774.title: "任意合成终端"
 }

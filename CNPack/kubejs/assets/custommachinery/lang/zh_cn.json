@@ -16,12 +16,12 @@
 	"item.custommachinery.fusion_reactor.tooltips.2": "原质必须按颜色顺序输入（沿矩阵中的顺时针方向）。",
 	"block.custommachinery.greenhouse": "温室",
 	"item.custommachinery.greenhouse.tooltips": "必须放置在房间顶部屏障方块（透明）的正下方。",
-	"block.custommachinery.liquid_burner": "流体发电机",
+	"block.custommachinery.liquid_burner": "液体燃机",
 	"block.custommachinery.liquid_drill": "液态原质钻机",
 	"item.custommachinery.liquid_drill.tooltips": "必须放置在原质矿床上。",
 	"block.custommachinery.manufactory": "加工厂",
     "gui.custommachinery.manufactory": "加工厂",
-	"block.custommachinery.materia_burner": "原质发电机",
+	"block.custommachinery.materia_burner": "原质燃机",
 	"block.custommachinery.melter": "熔融炉",
 	"block.custommachinery.mixer": "搅拌机",
 	"block.custommachinery.perfect_centrifuge": "完美离心机",
@@ -36,8 +36,8 @@
 	"block.custommachinery.perfect_manufactory": "完美加工厂",
 	"block.custommachinery.perfect_melter": "完美熔融炉",
 	"block.custommachinery.perfect_mixer": "完美搅拌机",
-	"block.custommachinery.perfect_reformer": "完美流体成型室",
+	"block.custommachinery.perfect_reformer": "完美造型器",
 	"block.custommachinery.precision_manufactory": "高精加工厂",
     "gui.custommachinery.percision_manufactory": "高精加工厂",
-	"block.custommachinery.reformer": "流体成型室"
+	"block.custommachinery.reformer": "造型器"
 }
