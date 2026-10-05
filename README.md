@@ -1,4 +1,5 @@
 <div align="center">
+   <img height="256px" width="256px" alt="logo" src="https://media.forgecdn.net/avatars/thumbnails/1798/290/256/256/639138809854261993_animated.gif"/>
    <h1>Matrix of Materia 项目简体中文翻译</h1>
 </div>
 
