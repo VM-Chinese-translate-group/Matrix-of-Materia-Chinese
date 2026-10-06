@@ -2,7 +2,10 @@
   "formatVersion": 1,
   "name": "Matrix of Materia简中汉化",
   "description": "Matrix of Materia简体中文汉化，记得额外下载i18n模组",
-  "modpackVersionRange": "[1.0.6,)",
+  "modpack": {
+    "name": "Matrix of Materia",
+    "versionRange": "[1.0.6,)"
+  },
   "authors": [
     "VM汉化组"
   ],

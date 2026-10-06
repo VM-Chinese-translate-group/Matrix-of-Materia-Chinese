@@ -10,7 +10,7 @@
 ### 📌 汉化相关
 
 - **汉化项目**：[Paratranz](https://paratranz.cn/projects/20928)
-- **汉化发布**：[VM 汉化组官网](https://vmct-cn.top/modpacks/项目)
+- **汉化发布**：[VM 汉化组官网](https://vmct-cn.top/modpacks/matrix)
 - **译者名单**：[贡献者排行榜](https://paratranz.cn/projects/20928/leaderboard)
 
 # 📖 整合包介绍
